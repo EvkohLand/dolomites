@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-11-28T15:25Z",
+  "genere_le": "2026-11-28T23:37Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-11-28T16:20"
+      "maj": "2026-11-28T20:00"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -424,20 +424,6 @@
       "gps": [
         46.52065,
         11.44338
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "2740701",
-      "route": "LS/SP139 — Laion - S. Pietro",
-      "niveau": "fermeture",
-      "etat": "traffico bloccato",
-      "texte": "A Laion (km 2,350 - km 2,600) CHIUSURA al traffico dalle ore 15:00 alle ore 20:00 in occasione della sfilata di Krampus. Il traffico potrà essere deviato sulla via Trojer Anger, via Nassenweg e via Vogelweide (tranne nella fascia oraria tra le ore 18.00 e le ore 20.00).",
-      "debut": "2026-11-28",
-      "fin": "2026-11-28",
-      "gps": [
-        46.60609,
-        11.56291
       ]
     },
     {
