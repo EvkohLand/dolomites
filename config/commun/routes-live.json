@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-11-28T23:37Z",
+  "genere_le": "2026-11-29T07:11Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-11-28T20:00"
+      "maj": "2026-11-29T07:17"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -16,7 +16,7 @@
     "veneto": {
       "libelle": "Veneto Strade — avis de circulation, province de Belluno",
       "url": "https://www.venetostrade.it/myportal/VSSPA/home",
-      "maj": "2026-11-28"
+      "maj": "2026-11-29"
     }
   },
   "messages": [
@@ -242,20 +242,6 @@
       "gps": [
         46.4919,
         11.34462
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "3035101",
-      "route": "Comune di Laives",
-      "niveau": "fermeture",
-      "etat": "traffico bloccato",
-      "texte": "Per la manifestazione „Krampuslauf“ le seguenti strade sono CHIUSE per il tempo necessario al transito della sfilata dalle ore 13:00 alle ore 24:00: via Kennedy dall’intersezione di via Pietralba (Crosara) fino all’intersezione con via Galizia, via Galizia dalla rotatoria fino all’intersezione con via Kennedy e via Noldin. Il traffico viene deviato localmente.",
-      "debut": "2026-11-28",
-      "fin": "2026-11-28",
-      "gps": [
-        46.42694,
-        11.33727
       ]
     },
     {
@@ -606,6 +592,20 @@
       "gps": [
         46.82782,
         11.80196
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3168712",
+      "route": "LS/SP62 — Laimburg",
+      "niveau": "gene",
+      "etat": "rallentamenti",
+      "texte": "Ad Ora (km 8,500 - km 9,000) senso unico alternato dalle ore 08:00 alle ore 12:00 e dalle ore 13:00 alle ore 17:00 per lavori di messa in sicurezza.",
+      "debut": "2026-12-14",
+      "fin": "2026-12-18",
+      "gps": [
+        46.36428,
+        11.29672
       ]
     },
     {
