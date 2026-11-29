@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-11-28T16:23Z",
+  "genere_le": "2026-11-29T16:29Z",
   "rayon_km": 5,
   "note": "Stations à moins de 5 km du tracé du jour ou de la nuit, triées par prix du gazole. Italie : prix « self » (libre-service) quand il existe. Un prix de plus de 8 jours est écarté.",
   "sources": {
     "FR": {
       "libelle": "Flux instantané prix-carburants (data.economie.gouv.fr)",
       "url": "https://www.prix-carburants.gouv.fr/",
-      "releve": "2026-11-28T16:37:29+00:00"
+      "releve": "2026-11-29T17:09:19+00:00"
     },
     "IT": {
       "libelle": "Osservaprezzi carburanti (MIMIT), prix communiqués",
@@ -18,10 +18,10 @@
   "moyennes": {
     "FR": {
       "gazole": 2.042,
-      "e10": 1.914,
-      "sp95": 1.977,
-      "n": 8443,
-      "date": "2026-11-28",
+      "e10": 1.915,
+      "sp95": 1.975,
+      "n": 8266,
+      "date": "2026-11-29",
       "perimetre": "toutes stations"
     },
     "IT": {
@@ -47,7 +47,7 @@
       "gazole_mode": "self",
       "sp95": 1.861,
       "e10": 1.82,
-      "releve": "2026-11-28T09:10:30+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-13140010": {
       "pays": "FR",
@@ -61,7 +61,7 @@
       "gazole": 1.917,
       "gazole_mode": "self",
       "e10": 1.863,
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-30900018": {
       "pays": "FR",
@@ -74,7 +74,7 @@
       ],
       "gazole": 1.92,
       "gazole_mode": "self",
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-30900017": {
       "pays": "FR",
@@ -88,7 +88,7 @@
       "gazole": 1.92,
       "gazole_mode": "self",
       "e10": 1.817,
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-83490001": {
       "pays": "FR",
@@ -116,7 +116,7 @@
       "gazole": 1.92,
       "gazole_mode": "self",
       "e10": 1.817,
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-30000019": {
       "pays": "FR",
@@ -130,7 +130,7 @@
       "gazole": 1.92,
       "gazole_mode": "self",
       "e10": 1.817,
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-13100017": {
       "pays": "FR",
@@ -144,7 +144,7 @@
       "gazole": 1.929,
       "gazole_mode": "self",
       "e10": 1.809,
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-13090017": {
       "pays": "FR",
@@ -158,7 +158,7 @@
       "gazole": 1.929,
       "gazole_mode": "self",
       "e10": 1.804,
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-13100014": {
       "pays": "FR",
@@ -172,7 +172,7 @@
       "gazole": 1.929,
       "gazole_mode": "self",
       "e10": 1.804,
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-13100015": {
       "pays": "FR",
@@ -186,7 +186,7 @@
       "gazole": 1.929,
       "gazole_mode": "self",
       "e10": 1.804,
-      "releve": "2026-11-28T00:01:00+00:00"
+      "releve": "2026-11-29T00:01:00+00:00"
     },
     "FR-13130006": {
       "pays": "FR",
