@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-11-30T08:00Z",
+  "genere_le": "2026-11-30T20:30Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-11-30T08:27"
+      "maj": "2026-11-30T20:00"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -218,6 +218,34 @@
     },
     {
       "source": "bz",
+      "id": "3169301",
+      "route": "",
+      "niveau": "gene",
+      "etat": "rallentamenti",
+      "texte": "Per uno sciopero nazionale di 24 ore i treni di Trenitalia e SAD dalle ore 21:00 di giovedì 03.12.2026 alle ore 21:00 di venerdì 04.12.2026 potranno subire soppressioni e ritardi. Lo sciopero può interessare anche i treni a lunga percorrenza. Venerdì 04.12.2026 dalle ore 00:00 alle ore 24:00 ci potranno essere cambiamenti di orario e cancellazioni sugli autobus di SASA e Simobil. I servizi…",
+      "debut": "2026-11-30",
+      "fin": "2026-12-04",
+      "gps": [
+        46.49653,
+        11.35813
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "2882101",
+      "route": "A22 — Autostrada del Brennero",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "In direzione sud l’uscita di Bolzano Nord è CHIUSA dalle ore 21:00 alle ore 06:00 a causa di lavori.",
+      "debut": "2026-11-30",
+      "fin": "2026-12-01",
+      "gps": [
+        46.49504,
+        11.40902
+      ]
+    },
+    {
+      "source": "bz",
       "id": "2918412",
       "route": "Comune di Bolzano",
       "niveau": "fermeture",
@@ -228,6 +256,20 @@
       "gps": [
         46.49305,
         11.35468
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3077512",
+      "route": "Comune di Bolzano",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "La via San Maurizio nel tratto tra la rotonda Largo Donatori del Sangue e Via Merano è CHIUSA al traffico per lavori (giorni feriali).",
+      "debut": "2026-10-02",
+      "fin": "2026-12-22",
+      "gps": [
+        46.50186,
+        11.31184
       ]
     },
     {
@@ -452,6 +494,20 @@
       "gps": [
         46.81723,
         11.72316
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3015801",
+      "route": "LS/SP157 — Elle",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "A Mantana (km 1,200 – km 2,000) CHIUSURA al traffico dalle ore 08:00 alle ore 17:00 per lavori di taglio alperi.",
+      "debut": "2026-11-30",
+      "fin": "2026-12-04",
+      "gps": [
+        46.77308,
+        11.85746
       ]
     },
     {
@@ -722,6 +778,20 @@
     },
     {
       "source": "bz",
+      "id": "3169101",
+      "route": "SS12 — dell'Abetone e del Brennero",
+      "niveau": "gene",
+      "etat": "rallentamenti",
+      "texte": "Tra il casello autostradale di Bolzano Nord e Prato Isarco all’altezza della ditta “Gastrofresh” (km 445,000 - km 445,050; km 445,300 - km 445,500) a tratti senso unico alternato dalle ore 09:00 alle ore 12:00 e dalle ore 13:00 alle ore 16:00 a causa di lavori.",
+      "debut": "2026-11-30",
+      "fin": "2026-12-03",
+      "gps": [
+        46.49276,
+        11.43163
+      ]
+    },
+    {
+      "source": "bz",
       "id": "578712",
       "route": "SS12 — dell'Abetone e del Brennero",
       "niveau": "gene",
@@ -830,6 +900,20 @@
       "gps": [
         46.76059,
         12.09334
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3169001",
+      "route": "SS49 — della Pusteria",
+      "niveau": "gene",
+      "etat": "rallentamenti",
+      "texte": "Tra Rasun di Sotto e il lago artificiale di Valdaora (km 43,600 - km 43,920) senso unico alternato dalle ore 07:00 alle ore 16:00 per lavori di taglio alberi.",
+      "debut": "2026-12-01",
+      "fin": "2026-12-04",
+      "gps": [
+        46.76522,
+        12.04666
       ]
     }
   ],
