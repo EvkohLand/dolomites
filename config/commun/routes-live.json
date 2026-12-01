@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-11-30T20:30Z",
+  "genere_le": "2026-12-01T15:55Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-11-30T20:00"
+      "maj": "2026-12-01T16:31"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -16,7 +16,7 @@
     "veneto": {
       "libelle": "Veneto Strade — avis de circulation, province de Belluno",
       "url": "https://www.venetostrade.it/myportal/VSSPA/home",
-      "maj": "2026-11-30"
+      "maj": "2026-12-01"
     }
   },
   "messages": [
@@ -236,9 +236,9 @@
       "route": "A22 — Autostrada del Brennero",
       "niveau": "fermeture",
       "etat": "traffico bloccato",
-      "texte": "In direzione sud l’uscita di Bolzano Nord è CHIUSA dalle ore 21:00 alle ore 06:00 a causa di lavori.",
-      "debut": "2026-11-30",
-      "fin": "2026-12-01",
+      "texte": "In direzione nord l’entrata di Bolzano Nord è CHIUSA dalle ore 21:00 alle ore 06:00 a causa di lavori.",
+      "debut": "2026-12-01",
+      "fin": "2026-12-02",
       "gps": [
         46.49504,
         11.40902
@@ -284,20 +284,6 @@
       "gps": [
         46.4919,
         11.34462
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "3138612",
-      "route": "Comune di Laives",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "In via Galizia all’altezza del numero civico 14 senso unico alternato per lavori di scavo e la posa di cavidotti.",
-      "debut": "2026-11-01",
-      "fin": "2026-11-30",
-      "gps": [
-        46.42919,
-        11.34087
       ]
     },
     {
@@ -456,16 +442,16 @@
     },
     {
       "source": "bz",
-      "id": "3074212",
-      "route": "LS/SP139 — Laion - S. Pietro",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "A Laion (km 2,550 - km 2,650) senso unico alternato per lavori.",
-      "debut": "2026-09-14",
-      "fin": "2026-11-30",
+      "id": "3088401",
+      "route": "LS/SP14 — Caldaro - Roverè della Luna",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "A Caldaro all'altezza Manicor CHIUSURA dopo un incidente.",
+      "debut": "2026-12-01",
+      "fin": "",
       "gps": [
-        46.60924,
-        11.56587
+        46.39823,
+        11.25213
       ]
     },
     {
@@ -540,6 +526,20 @@
     },
     {
       "source": "bz",
+      "id": "3059312",
+      "route": "LS/SP165 — Merano - Bolzano",
+      "niveau": "gene",
+      "etat": "rallentamenti",
+      "texte": "A Settequerce (km 221,100 - km 221,600) senso unico alternato per esecuzione rifacimento muro.",
+      "debut": "2026-12-01",
+      "fin": "2026-12-11",
+      "gps": [
+        46.51009,
+        11.27578
+      ]
+    },
+    {
+      "source": "bz",
       "id": "647512",
       "route": "LS/SP184 — Vandoies di sotto",
       "niveau": "gene",
@@ -610,20 +610,6 @@
     },
     {
       "source": "bz",
-      "id": "3062012",
-      "route": "LS/SP24 — Prato Isarco - Ponte Gardena",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "A Fiè (km 6,430 - km 6,570) senso unico alternato per la costruzione di una nuova fermata bus (anche nel fine settimana).",
-      "debut": "2026-10-20",
-      "fin": "2026-11-30",
-      "gps": [
-        46.50809,
-        11.51002
-      ]
-    },
-    {
-      "source": "bz",
       "id": "3124912",
       "route": "LS/SP24 — Prato Isarco - Ponte Gardena",
       "niveau": "gene",
@@ -662,20 +648,6 @@
       "gps": [
         46.36428,
         11.29672
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "3008812",
-      "route": "LS/SP72 — Aldino - Nova Ponente",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "Ad Aldino (km 5,450 - km 5,700) senso unico alternato per lavori di ampliamento dei marciapiedi (giorni feriali).",
-      "debut": "2026-09-14",
-      "fin": "2026-11-30",
-      "gps": [
-        46.36874,
-        11.35312
       ]
     },
     {
@@ -792,20 +764,6 @@
     },
     {
       "source": "bz",
-      "id": "578712",
-      "route": "SS12 — dell'Abetone e del Brennero",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "Su tutte le strade statali, provinciali e comunali di competenza del servizio strade Salto - Sciliar a tratti si possono verificare chiusure temporanee con attese fino a 15 minuti per lavori di taglio erba.",
-      "debut": "2026-05-15",
-      "fin": "2026-11-30",
-      "gps": [
-        46.57898,
-        11.52248
-      ]
-    },
-    {
-      "source": "bz",
       "id": "609508",
       "route": "SS241 — di Val d'Ega e Passo Costalunga",
       "niveau": "info",
@@ -830,34 +788,6 @@
       "gps": [
         46.64479,
         11.58281
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "3128712",
-      "route": "SS244 — di Val Badia",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "A Longega (km 10,000 - km 10,500) senso unico alternato e chiusure temporanee fino a 10 minuti per lavori di mitigazione del rischio di caduta massi.",
-      "debut": "2026-08-24",
-      "fin": "2026-11-30",
-      "gps": [
-        46.71955,
-        11.88821
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "670712",
-      "route": "SS244 — di Val Badia",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "A Punt de Fer (km 21,800 - km 23,000) senso unico alternato dalle ore 08:00 alle ore 17:00 con tempi di attesa fino a 10 minuti per lavori di taglio piante.",
-      "debut": "2026-11-16",
-      "fin": "2026-11-30",
-      "gps": [
-        46.63203,
-        11.89627
       ]
     },
     {
@@ -917,5 +847,12 @@
       ]
     }
   ],
-  "veneto": []
+  "veneto": [
+    {
+      "titre": "Chiusura SP 563 \"di Salesei\" dal km 3+100 Loc Sopracordevole, al km 4+700 loc Digonera causa frana.",
+      "texte": "Situazione strade provinciali e regionali in Provincia di Belluno in gestione a Veneto Strade S.p.A. Aggiornamento al 01/12/2026 ore 08:00 Si comunica la chiusura del seguente tratto stradale: - S.P. 563 \"di Salesei\" dalla progressiva km 3+100 (loc. Sopracordevole) alla progressiva km 4+700 (loc. Digonera) a causa di frana.",
+      "date": "2026-12-01T07:15",
+      "url": "https://www.venetostrade.it/myportal/VSSPA/avvisi/chiusura-sp-563-di-salesei-dal-km-3100-loc-sopracordevole-al-km-4700-loc-digonera-causa-frana"
+    }
+  ]
 }
