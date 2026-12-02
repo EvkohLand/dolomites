@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-01T15:55Z",
+  "genere_le": "2026-12-02T04:59Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-12-01T16:31"
+      "maj": "2026-12-01T20:00"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -16,7 +16,7 @@
     "veneto": {
       "libelle": "Veneto Strade — avis de circulation, province de Belluno",
       "url": "https://www.venetostrade.it/myportal/VSSPA/home",
-      "maj": "2026-12-01"
+      "maj": "2026-12-02"
     }
   },
   "messages": [
@@ -442,20 +442,6 @@
     },
     {
       "source": "bz",
-      "id": "3088401",
-      "route": "LS/SP14 — Caldaro - Roverè della Luna",
-      "niveau": "fermeture",
-      "etat": "traffico bloccato",
-      "texte": "A Caldaro all'altezza Manicor CHIUSURA dopo un incidente.",
-      "debut": "2026-12-01",
-      "fin": "",
-      "gps": [
-        46.39823,
-        11.25213
-      ]
-    },
-    {
-      "source": "bz",
       "id": "2892012",
       "route": "LS/SP153 — Fundres",
       "niveau": "gene",
@@ -466,20 +452,6 @@
       "gps": [
         46.85132,
         11.72537
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "647812",
-      "route": "LS/SP153 — Fundres",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "A Vandoies (km 0,325 - km 0,550) senso unico alternato per lavori.",
-      "debut": "2026-11-24",
-      "fin": "2026-12-01",
-      "gps": [
-        46.81723,
-        11.72316
       ]
     },
     {
@@ -796,7 +768,7 @@
       "route": "SS42 — Passo Mendola",
       "niveau": "gene",
       "etat": "rallentamenti",
-      "texte": "Tra Ponte Adige e Pillhof (km 239,000 – km 240,500) temporaneo restringimento della carreggiate e brevi interruzioni di massino 5 minuti per lavori per la realizzazione di due rotatorie (anche nel fine settimana).",
+      "texte": "Tra Ponte Adige e Pillhof (km 239,000 – km 240,500) temporaneo restringimento della carreggiate e brevi interruzioni di massimo 5 minuti per lavori per la realizzazione di due rotatorie (anche nel fine settimana).",
       "debut": "2026-11-30",
       "fin": "2027-03-09",
       "gps": [
@@ -844,6 +816,20 @@
       "gps": [
         46.76522,
         12.04666
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3169601",
+      "route": "SS49 — della Pusteria",
+      "niveau": "gene",
+      "etat": "rallentamenti",
+      "texte": "Tra Vandoies di Sopra e S.Sigismondo (km 18,500 - km 19,500) senso unico alternato e brevi interruzioni di massimo 10 minuti dalle ore 12:30 alle ore 16:00 e venerdí 04.12 dalle ore 08:00 alle ore 12:00 per lavori di abbattimento alberi.",
+      "debut": "2026-12-02",
+      "fin": "2026-12-04",
+      "gps": [
+        46.81154,
+        11.7845
       ]
     }
   ],
