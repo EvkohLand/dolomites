@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-02T04:59Z",
+  "genere_le": "2026-12-02T15:02Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-12-01T20:00"
+      "maj": "2026-12-02T15:32"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -232,16 +232,16 @@
     },
     {
       "source": "bz",
-      "id": "2882101",
+      "id": "3123801",
       "route": "A22 — Autostrada del Brennero",
       "niveau": "fermeture",
       "etat": "traffico bloccato",
-      "texte": "In direzione nord l’entrata di Bolzano Nord è CHIUSA dalle ore 21:00 alle ore 06:00 a causa di lavori.",
-      "debut": "2026-12-01",
-      "fin": "2026-12-02",
+      "texte": "In direzione nord l'entrata di Bolzano Nord è CHIUSA al traffico dalle ore 21:00 alle ore 06:00 a causa di lavori.",
+      "debut": "2026-12-02",
+      "fin": "2026-12-03",
       "gps": [
-        46.49504,
-        11.40902
+        46.49449,
+        11.40832
       ]
     },
     {
@@ -460,7 +460,7 @@
       "route": "LS/SP157 — Elle",
       "niveau": "fermeture",
       "etat": "traffico bloccato",
-      "texte": "A Mantana (km 1,200 – km 2,000) CHIUSURA al traffico dalle ore 08:00 alle ore 17:00 per lavori di taglio alperi.",
+      "texte": "A Mantana (km 1,200 – km 2,000) CHIUSURA al traffico dalle ore 08:00 alle ore 17:00 per lavori di taglio alberi.",
       "debut": "2026-11-30",
       "fin": "2026-12-04",
       "gps": [
@@ -596,6 +596,20 @@
     },
     {
       "source": "bz",
+      "id": "2813401",
+      "route": "LS/SP31 — Elvas - Sciaves",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "A Naz (km 5,200 - km 4,600) CHIUSURA al traffico dalle ore 15:30 alle ore 22:30 in occasione della corsa dei Krampus. Il traffico viene deviato.",
+      "debut": "2026-12-12",
+      "fin": "2026-12-12",
+      "gps": [
+        46.75367,
+        11.67768
+      ]
+    },
+    {
+      "source": "bz",
       "id": "3137712",
       "route": "LS/SP40 — Strada del Sole della Pusteria",
       "niveau": "gene",
@@ -606,6 +620,20 @@
       "gps": [
         46.82782,
         11.80196
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3034901",
+      "route": "LS/SP43 — Passo Furcia",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "Ad Valdaora (km 1,320 - km 1,600) CHIUSURA al traffico dalle ore 17:00 alle ore 17:30 in occasione di un corteo Krampus.",
+      "debut": "2026-12-06",
+      "fin": "2026-12-06",
+      "gps": [
+        46.76004,
+        12.02565
       ]
     },
     {
@@ -778,20 +806,6 @@
     },
     {
       "source": "bz",
-      "id": "3167912",
-      "route": "SS42 — Passo Mendola",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "All'altezza Pillhof (km 238,500 - km 238,700) senso unico alternato dalle ore 20:00 alle ore 06:00 per lavori di messa in sicurezza.",
-      "debut": "2026-11-30",
-      "fin": "2026-12-02",
-      "gps": [
-        46.47726,
-        11.2789
-      ]
-    },
-    {
-      "source": "bz",
       "id": "2996601",
       "route": "SS49 — della Pusteria",
       "niveau": "fermeture",
@@ -824,7 +838,7 @@
       "route": "SS49 — della Pusteria",
       "niveau": "gene",
       "etat": "rallentamenti",
-      "texte": "Tra Vandoies di Sopra e S.Sigismondo (km 18,500 - km 19,500) senso unico alternato e brevi interruzioni di massimo 10 minuti dalle ore 12:30 alle ore 16:00 e venerdí 04.12 dalle ore 08:00 alle ore 12:00 per lavori di abbattimento alberi.",
+      "texte": "Tra Vandoies di Sopra e S.Sigismondo (km 18,500 - km 19,500) senso unico alternato e brevi interruzioni di massimo 10 minuti dalle ore 12:30 alle ore 16:00 e venerdí 04.12.2026 dalle ore 08:00 alle ore 12:00 per lavori di abbattimento alberi.",
       "debut": "2026-12-02",
       "fin": "2026-12-04",
       "gps": [
