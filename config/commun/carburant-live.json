@@ -1,39 +1,51 @@
 {
-  "genere_le": "2026-12-02T04:58Z",
+  "genere_le": "2026-12-03T09:25Z",
   "rayon_km": 5,
   "note": "Stations à moins de 5 km du tracé du jour ou de la nuit, triées par prix du gazole. Italie : prix « self » (libre-service) quand il existe. Un prix de plus de 8 jours est écarté.",
   "sources": {
     "FR": {
       "libelle": "Flux instantané prix-carburants (data.economie.gouv.fr)",
       "url": "https://www.prix-carburants.gouv.fr/",
-      "releve": "2026-12-02T05:30:00+00:00"
+      "releve": "2026-12-03T10:09:29+00:00"
     },
     "IT": {
       "libelle": "Osservaprezzi carburanti (MIMIT), prix communiqués",
       "url": "https://carburanti.mise.gov.it/",
-      "extraction": "2026-11-23",
-      "perime": true
+      "extraction": "2026-12-02"
     }
   },
   "moyennes": {
     "FR": {
-      "gazole": 2.038,
+      "gazole": 2.035,
       "e10": 1.908,
-      "sp95": 1.974,
-      "n": 8713,
-      "date": "2026-12-02",
+      "sp95": 1.973,
+      "n": 8769,
+      "date": "2026-12-03",
       "perimetre": "toutes stations"
     },
     "IT": {
-      "gazole": 2.196,
-      "sp95": 1.94,
-      "n": 19058,
-      "date": "2026-11-23",
-      "perimetre": "libre-service hors autoroute",
-      "perime": true
+      "gazole": 2.179,
+      "sp95": 1.906,
+      "n": 19385,
+      "date": "2026-12-02",
+      "perimetre": "libre-service hors autoroute"
     }
   },
   "stations": {
+    "FR-34400018": {
+      "pays": "FR",
+      "id": "34400018",
+      "nom": "Lunel — 487 Av.gal. De Gaulle Rn 113",
+      "adresse": "487 Av.gal. De Gaulle Rn 113, 34400 Lunel",
+      "gps": [
+        43.67875,
+        4.1433
+      ],
+      "gazole": 1.919,
+      "gazole_mode": "self",
+      "e10": 1.832,
+      "releve": "2026-12-03T07:02:47+00:00"
+    },
     "FR-30900018": {
       "pays": "FR",
       "id": "30900018",
@@ -43,10 +55,10 @@
         43.812,
         4.339
       ],
-      "gazole": 1.918,
+      "gazole": 1.928,
       "gazole_mode": "self",
-      "e10": 1.825,
-      "releve": "2026-12-02T00:01:00+00:00"
+      "e10": 1.829,
+      "releve": "2026-12-03T00:01:00+00:00"
     },
     "FR-30900017": {
       "pays": "FR",
@@ -57,10 +69,10 @@
         43.81,
         4.329
       ],
-      "gazole": 1.918,
+      "gazole": 1.928,
       "gazole_mode": "self",
-      "e10": 1.825,
-      "releve": "2026-12-02T00:01:00+00:00"
+      "e10": 1.829,
+      "releve": "2026-12-03T00:01:00+00:00"
     },
     "FR-30900016": {
       "pays": "FR",
@@ -71,10 +83,10 @@
         43.822,
         4.329
       ],
-      "gazole": 1.918,
+      "gazole": 1.928,
       "gazole_mode": "self",
-      "e10": 1.825,
-      "releve": "2026-12-02T00:01:00+00:00"
+      "e10": 1.829,
+      "releve": "2026-12-03T00:01:00+00:00"
     },
     "FR-30000019": {
       "pays": "FR",
@@ -85,106 +97,9 @@
         43.825,
         4.379
       ],
-      "gazole": 1.918,
-      "gazole_mode": "self",
-      "releve": "2026-12-02T00:01:00+00:00"
-    },
-    "FR-34400018": {
-      "pays": "FR",
-      "id": "34400018",
-      "nom": "Lunel — 487 Av.gal. De Gaulle Rn 113",
-      "adresse": "487 Av.gal. De Gaulle Rn 113, 34400 Lunel",
-      "gps": [
-        43.67875,
-        4.1433
-      ],
-      "gazole": 1.926,
-      "gazole_mode": "self",
-      "e10": 1.812,
-      "releve": "2026-12-02T00:01:00+00:00"
-    },
-    "FR-30470004": {
-      "pays": "FR",
-      "id": "30470004",
-      "nom": "Aimargues — Rd 6313 - Route De La Petite Cam",
-      "adresse": "Rd 6313 - Route De La Petite Cam, 30470 Aimargues",
-      "gps": [
-        43.696,
-        4.2
-      ],
-      "gazole": 1.926,
-      "gazole_mode": "self",
-      "e10": 1.812,
-      "releve": "2026-12-02T00:01:00+00:00"
-    },
-    "FR-30900023": {
-      "pays": "FR",
-      "id": "30900023",
-      "nom": "Nîmes — 200 Avenue Du Docteur Claude Baillet",
-      "adresse": "200 Avenue Du Docteur Claude Baillet, 30000 Nîmes",
-      "gps": [
-        43.81,
-        4.36
-      ],
       "gazole": 1.928,
       "gazole_mode": "self",
-      "e10": 1.834,
-      "releve": "2026-12-01T08:57:55+00:00"
-    },
-    "FR-13090018": {
-      "pays": "FR",
-      "id": "13090018",
-      "nom": "Aix-En-Provence — 1140 Rte Avignon Qu.celony Rn7",
-      "adresse": "1140 Rte Avignon Qu.celony Rn7, 13090 Aix-En-Provence",
-      "gps": [
-        43.557,
-        5.418
-      ],
-      "gazole": 1.928,
-      "gazole_mode": "self",
-      "e10": 1.81,
-      "releve": "2026-12-02T00:01:00+00:00"
-    },
-    "FR-13100017": {
-      "pays": "FR",
-      "id": "13100017",
-      "nom": "Aix-En-Provence — Avenue Henri Mauriat",
-      "adresse": "Avenue Henri Mauriat, 13100 Aix-En-Provence",
-      "gps": [
-        43.516,
-        5.466
-      ],
-      "gazole": 1.929,
-      "gazole_mode": "self",
-      "releve": "2026-12-02T00:01:00+00:00"
-    },
-    "FR-13100014": {
-      "pays": "FR",
-      "id": "13100014",
-      "nom": "Aix-En-Provence — 122 Cours Gambetta",
-      "adresse": "122 Cours Gambetta, 13100 Aix-En-Provence",
-      "gps": [
-        43.52086,
-        5.459
-      ],
-      "gazole": 1.929,
-      "gazole_mode": "self",
-      "e10": 1.819,
-      "releve": "2026-12-02T00:01:00+00:00"
-    },
-    "FR-13100015": {
-      "pays": "FR",
-      "id": "13100015",
-      "nom": "Aix-En-Provence — Avenue Du Mal De Lattre Tassigny",
-      "adresse": "Avenue Du Mal De Lattre Tassigny, 13100 Aix-En-Provence",
-      "gps": [
-        43.53201,
-        5.43734
-      ],
-      "gazole": 1.929,
-      "gazole_mode": "self",
-      "e10": 1.819,
-      "releve": "2026-12-02T00:01:00+00:00"
+      "releve": "2026-12-03T00:01:00+00:00"
     },
     "FR-6110009": {
       "pays": "FR",
@@ -197,8 +112,109 @@
       ],
       "gazole": 1.932,
       "gazole_mode": "self",
-      "e10": 1.84,
-      "releve": "2026-12-02T00:01:00+00:00"
+      "e10": 1.849,
+      "releve": "2026-12-03T00:01:00+00:00"
+    },
+    "FR-6250010": {
+      "pays": "FR",
+      "id": "6250010",
+      "nom": "Mougins — 492 Route Du Cannet",
+      "adresse": "492 Route Du Cannet, 06250 Mougins",
+      "gps": [
+        43.58339,
+        7.00957
+      ],
+      "gazole": 1.932,
+      "gazole_mode": "self",
+      "e10": 1.831,
+      "releve": "2026-12-03T00:01:00+00:00"
+    },
+    "FR-6150008": {
+      "pays": "FR",
+      "id": "6150008",
+      "nom": "Cannes — Aeroport Cannes Mandelieu Rn 7",
+      "adresse": "Aeroport Cannes Mandelieu Rn 7, 06150 Cannes",
+      "gps": [
+        43.55,
+        6.958
+      ],
+      "gazole": 1.932,
+      "gazole_mode": "self",
+      "e10": 1.849,
+      "releve": "2026-12-03T00:01:00+00:00"
+    },
+    "FR-13300010": {
+      "pays": "FR",
+      "id": "13300010",
+      "nom": "Salon-De-Provence — Rn 113 - Zac De La Crau",
+      "adresse": "Rn 113 - Zac De La Crau, 13300 Salon-De-Provence",
+      "gps": [
+        43.64,
+        5.048
+      ],
+      "gazole": 1.936,
+      "gazole_mode": "self",
+      "e10": 1.846,
+      "releve": "2026-12-03T00:01:00+00:00"
+    },
+    "FR-13090018": {
+      "pays": "FR",
+      "id": "13090018",
+      "nom": "Aix-En-Provence — 1140 Rte Avignon Qu.celony Rn7",
+      "adresse": "1140 Rte Avignon Qu.celony Rn7, 13090 Aix-En-Provence",
+      "gps": [
+        43.557,
+        5.418
+      ],
+      "gazole": 1.936,
+      "gazole_mode": "self",
+      "e10": 1.819,
+      "releve": "2026-12-03T00:01:00+00:00"
+    },
+    "FR-13100015": {
+      "pays": "FR",
+      "id": "13100015",
+      "nom": "Aix-En-Provence — Avenue Du Mal De Lattre Tassigny",
+      "adresse": "Avenue Du Mal De Lattre Tassigny, 13100 Aix-En-Provence",
+      "gps": [
+        43.53201,
+        5.43734
+      ],
+      "gazole": 1.939,
+      "gazole_mode": "self",
+      "e10": 1.819,
+      "releve": "2026-12-03T00:01:00+00:00"
+    },
+    "FR-13130006": {
+      "pays": "FR",
+      "id": "13130006",
+      "nom": "Berre-L'Étang — Les Grapoux Route Nationale 113",
+      "adresse": "Les Grapoux Route Nationale 113, 13130 Berre-L'Étang",
+      "gps": [
+        43.519,
+        5.2
+      ],
+      "gazole": 1.939,
+      "gazole_mode": "self",
+      "e10": 1.838,
+      "releve": "2026-12-02T08:15:29+00:00"
+    },
+    "IT-43439": {
+      "pays": "IT",
+      "id": "43439",
+      "nom": "Stazione Eni",
+      "marque": "Agip Eni",
+      "adresse": "450 Di Affi, Km. 4+800, Affi 37017, Lazise (VR)",
+      "gps": [
+        45.47775,
+        10.76335
+      ],
+      "gazole": 1.679,
+      "gazole_mode": "self",
+      "gazole_servito": 1.889,
+      "sp95": 1.769,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T21:43"
     },
     "IT-6506": {
       "pays": "IT",
@@ -214,7 +230,7 @@
       "gazole_mode": "self",
       "sp95": 1.739,
       "sp95_mode": "self",
-      "releve": "2026-11-18T01:01"
+      "releve": "2026-12-02T01:40"
     },
     "IT-55904": {
       "pays": "IT",
@@ -231,40 +247,103 @@
       "gazole_servito": 2.059,
       "sp95": 1.889,
       "sp95_mode": "self",
-      "releve": "2026-11-22T21:30"
+      "releve": "2026-11-27T21:30"
     },
-    "IT-22755": {
+    "IT-50291": {
       "pays": "IT",
-      "id": "22755",
-      "nom": "Gama Snc Indipendente",
-      "marque": "Indépendante (pompe blanche)",
-      "adresse": "Via Bossotti 15 25011, Calcinato (BS)",
+      "id": "50291",
+      "nom": "Rezzato",
+      "marque": "Auchan",
+      "adresse": "Via Treponti Snc 25086, Rezzato (BS)",
       "gps": [
-        45.43507,
-        10.42842
+        45.50434,
+        10.3398
       ],
-      "gazole": 2.146,
-      "gazole_mode": "servito",
-      "sp95": 1.878,
-      "sp95_mode": "servito",
-      "releve": "2026-11-20T08:10"
-    },
-    "IT-40641": {
-      "pays": "IT",
-      "id": "40641",
-      "nom": "Simoil",
-      "marque": "Indépendante (pompe blanche)",
-      "adresse": "Via Novi 39 15060, Basaluzzo (AL)",
-      "gps": [
-        44.76911,
-        8.71439
-      ],
-      "gazole": 2.149,
+      "gazole": 2.074,
       "gazole_mode": "self",
-      "gazole_servito": 2.149,
-      "sp95": 1.889,
+      "sp95": 1.834,
       "sp95_mode": "self",
-      "releve": "2026-11-21T11:54"
+      "releve": "2026-12-01T16:30"
+    },
+    "IT-11532": {
+      "pays": "IT",
+      "id": "11532",
+      "nom": "Rezzato-Via Treponti 75 Loc.due Porte",
+      "marque": "Q8",
+      "adresse": "Via Treponti Loc.due Porte 75 25080, Rezzato (BS)",
+      "gps": [
+        45.50332,
+        10.3433
+      ],
+      "gazole": 2.079,
+      "gazole_mode": "self",
+      "sp95": 1.839,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T14:37"
+    },
+    "IT-48822": {
+      "pays": "IT",
+      "id": "48822",
+      "nom": "6275",
+      "marque": "Tamoil",
+      "adresse": "Padana Superiore 112 25080, Mazzano (BS)",
+      "gps": [
+        45.48979,
+        10.36546
+      ],
+      "gazole": 2.089,
+      "gazole_mode": "self",
+      "sp95": 1.849,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T12:32"
+    },
+    "IT-7258": {
+      "pays": "IT",
+      "id": "7258",
+      "nom": "Castenedolo -Ss236 Goitese Km55 325",
+      "marque": "Q8",
+      "adresse": "Via Brescia Ss. 236 Goitese Km 55+3 325 25014, Castenedolo (BS)",
+      "gps": [
+        45.48963,
+        10.27681
+      ],
+      "gazole": 2.099,
+      "gazole_mode": "self",
+      "sp95": 1.859,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T14:37"
+    },
+    "IT-11528": {
+      "pays": "IT",
+      "id": "11528",
+      "nom": "Desenzano Del Garda-Via Mantova 7",
+      "marque": "Q8",
+      "adresse": "Via Mantova 7 25015, Desenzano Del Garda (BS)",
+      "gps": [
+        45.45607,
+        10.52293
+      ],
+      "gazole": 2.099,
+      "gazole_mode": "self",
+      "sp95": 1.879,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T01:40"
+    },
+    "IT-6471": {
+      "pays": "IT",
+      "id": "6471",
+      "nom": "Castenedolo Bretella Ss 236 - Ss 11 Variante",
+      "marque": "Q8",
+      "adresse": "Bretella Ss 236 - Ss 11 Variante Snc 25014, Castenedolo (BS)",
+      "gps": [
+        45.46127,
+        10.31905
+      ],
+      "gazole": 2.099,
+      "gazole_mode": "self",
+      "sp95": 1.839,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T14:37"
     },
     "IT-59186": {
       "pays": "IT",
@@ -276,129 +355,45 @@
         45.52104,
         10.21338
       ],
-      "gazole": 2.149,
+      "gazole": 2.099,
       "gazole_mode": "self",
-      "gazole_servito": 2.229,
-      "sp95": 1.899,
+      "gazole_servito": 2.179,
+      "sp95": 1.849,
       "sp95_mode": "self",
-      "releve": "2026-11-21T18:10"
+      "releve": "2026-12-02T07:55"
     },
-    "IT-4954": {
+    "IT-26469": {
       "pays": "IT",
-      "id": "4954",
-      "nom": "Pv04 Novi Ligure",
-      "marque": "Ratti",
-      "adresse": "Via Strada Boscomarengo 20 15067, Novi Ligure (Al) 15067",
+      "id": "26469",
+      "nom": "Distributore G-Station Molinetto Di Mazzano",
+      "marque": "Indépendante (pompe blanche)",
+      "adresse": "Viale Brescia Snc 25080, Mazzano (BS)",
       "gps": [
-        44.7735,
-        8.76436
+        45.50234,
+        10.3518
       ],
-      "gazole": 2.149,
+      "gazole": 2.099,
       "gazole_mode": "self",
-      "gazole_servito": 2.249,
-      "sp95": 1.889,
+      "gazole_servito": 2.299,
+      "sp95": 1.859,
       "sp95_mode": "self",
-      "releve": "2026-11-23T06:44"
+      "releve": "2026-12-01T10:03"
     },
-    "IT-33147": {
+    "IT-45844": {
       "pays": "IT",
-      "id": "33147",
-      "nom": "Tamoil Agazzna",
+      "id": "45844",
+      "nom": "3475",
       "marque": "Tamoil",
-      "adresse": "Str.prov.n.28 Per Gossolengo Km1+50ls 29121, Piacenza (PC)",
+      "adresse": "Eridano 21/C 26100, Cremona (CR)",
       "gps": [
-        45.02477,
-        9.65474
+        45.1372,
+        9.99855
       ],
-      "gazole": 2.149,
+      "gazole": 2.099,
       "gazole_mode": "self",
-      "gazole_servito": 2.349,
-      "sp95": 1.889,
+      "sp95": 1.859,
       "sp95_mode": "self",
-      "releve": "2026-11-21T09:02"
-    },
-    "IT-28253": {
-      "pays": "IT",
-      "id": "28253",
-      "nom": "Piacenza Petroli",
-      "marque": "Indépendante (pompe blanche)",
-      "adresse": "Strada Val Nure Km 4,176 29122, Piacenza (PC)",
-      "gps": [
-        45.01837,
-        9.68849
-      ],
-      "gazole": 2.149,
-      "gazole_mode": "self",
-      "gazole_servito": 2.149,
-      "sp95": 1.889,
-      "sp95_mode": "self",
-      "releve": "2026-11-21T08:48"
-    },
-    "IT-46495": {
-      "pays": "IT",
-      "id": "46495",
-      "nom": "Keropetrol Spa Pozzolo Formigaro",
-      "marque": "KEROPETROL",
-      "adresse": "Via Via Novi 25 15068, Pozzolo Formigaro (Al) 25 15068",
-      "gps": [
-        44.78767,
-        8.78804
-      ],
-      "gazole": 2.155,
-      "gazole_mode": "self",
-      "gazole_servito": 2.275,
-      "sp95": 1.915,
-      "sp95_mode": "self",
-      "releve": "2026-11-22T05:51"
-    },
-    "IT-49972": {
-      "pays": "IT",
-      "id": "49972",
-      "nom": "Coil - Rottofreno",
-      "marque": "COIL",
-      "adresse": "Via Emilia Pavese Fraz. S. Nicolo' Snc 29010, Rottofreno (PC)",
-      "gps": [
-        45.05597,
-        9.58768
-      ],
-      "gazole": 2.157,
-      "gazole_mode": "self",
-      "gazole_servito": 2.157,
-      "sp95": 1.898,
-      "sp95_mode": "self",
-      "releve": "2026-11-21T18:43"
-    },
-    "IT-55951": {
-      "pays": "IT",
-      "id": "55951",
-      "nom": "Shell Brescia Via Bettole - Loc. San Polo 26",
-      "marque": "Shell",
-      "adresse": "Bettole - Loc. S. Polo 26 25134, Brescia (BS)",
-      "gps": [
-        45.50352,
-        10.25956
-      ],
-      "gazole": 2.159,
-      "gazole_mode": "self",
-      "sp95": 1.919,
-      "sp95_mode": "self",
-      "releve": "2026-11-23T06:33"
-    },
-    "IT-59446": {
-      "pays": "IT",
-      "id": "59446",
-      "nom": "Green",
-      "marque": "Indépendante (pompe blanche)",
-      "adresse": "Via Della Cascinetta Sn 29015, Castel San Giovanni (PC)",
-      "gps": [
-        45.08025,
-        9.45202
-      ],
-      "gazole": 2.159,
-      "gazole_mode": "self",
-      "sp95": 1.909,
-      "sp95_mode": "self",
-      "releve": "2026-11-20T17:53"
+      "releve": "2026-12-01T12:34"
     },
     "IT-13692": {
       "pays": "IT",
@@ -412,9 +407,9 @@
       ],
       "gazole": 2.199,
       "gazole_mode": "self",
-      "sp95": 1.949,
+      "sp95": 1.939,
       "sp95_mode": "self",
-      "releve": "2026-11-20T21:42"
+      "releve": "2026-11-30T10:34"
     },
     "IT-57472": {
       "pays": "IT",
@@ -426,44 +421,12 @@
         46.57349,
         11.65489
       ],
-      "gazole": 2.175,
-      "gazole_mode": "self",
-      "gazole_servito": 2.175,
-      "sp95": 1.925,
-      "sp95_mode": "self",
-      "releve": "2026-11-22T16:06"
-    },
-    "IT-35174": {
-      "pays": "IT",
-      "id": "35174",
-      "nom": "Gnp Castelrotto",
-      "marque": "GNP",
-      "adresse": "Via Oswald Von Wolkenstein 51 39040, Castelrotto (Bz) 51 39040",
-      "gps": [
-        46.56339,
-        11.5569
-      ],
       "gazole": 2.177,
       "gazole_mode": "self",
-      "sp95": 1.927,
+      "gazole_servito": 2.177,
+      "sp95": 1.897,
       "sp95_mode": "self",
-      "releve": "2026-11-22T09:19"
-    },
-    "IT-35960": {
-      "pays": "IT",
-      "id": "35960",
-      "nom": "Gnp Laion",
-      "marque": "GNP",
-      "adresse": "Via Novale 118 39040, Laion (Bz) 118 39040",
-      "gps": [
-        46.60202,
-        11.55918
-      ],
-      "gazole": 2.177,
-      "gazole_mode": "self",
-      "sp95": 1.927,
-      "sp95_mode": "self",
-      "releve": "2026-11-22T09:23"
+      "releve": "2026-12-01T09:10"
     },
     "IT-4401": {
       "pays": "IT",
@@ -477,9 +440,25 @@
       ],
       "gazole": 2.177,
       "gazole_mode": "self",
-      "sp95": 1.927,
+      "sp95": 1.917,
       "sp95_mode": "self",
-      "releve": "2026-11-22T09:43"
+      "releve": "2026-11-30T09:29"
+    },
+    "IT-11543": {
+      "pays": "IT",
+      "id": "11543",
+      "nom": "Castelrotto-Pontives Ss 242",
+      "marque": "Q8",
+      "adresse": "Pontives Ss 242 S/N 39040, Castelrotto (BZ)",
+      "gps": [
+        46.58012,
+        11.63957
+      ],
+      "gazole": 2.179,
+      "gazole_mode": "self",
+      "sp95": 1.899,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T08:15"
     },
     "IT-63733": {
       "pays": "IT",
@@ -494,42 +473,9 @@
       "gazole": 2.179,
       "gazole_mode": "self",
       "gazole_servito": 2.369,
-      "sp95": 1.929,
+      "sp95": 1.919,
       "sp95_mode": "self",
-      "releve": "2026-11-19T13:48"
-    },
-    "IT-11543": {
-      "pays": "IT",
-      "id": "11543",
-      "nom": "Castelrotto-Pontives Ss 242",
-      "marque": "Q8",
-      "adresse": "Pontives Ss 242 S/N 39040, Castelrotto (BZ)",
-      "gps": [
-        46.58012,
-        11.63957
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-17T07:04"
-    },
-    "IT-8134": {
-      "pays": "IT",
-      "id": "8134",
-      "nom": "Q8 Finktankstelle",
-      "marque": "Q8",
-      "adresse": "Loc. S.giuseppe 24 39043, Chiusa (BZ)",
-      "gps": [
-        46.64525,
-        11.57313
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "gazole_servito": 2.199,
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-21T07:42"
+      "releve": "2026-11-27T13:58"
     },
     "IT-62758": {
       "pays": "IT",
@@ -542,25 +488,9 @@
         46.57028,
         11.52308
       ],
-      "gazole": 2.199,
+      "gazole": 2.179,
       "gazole_mode": "self",
-      "releve": "2026-11-18T17:15"
-    },
-    "IT-7806": {
-      "pays": "IT",
-      "id": "7806",
-      "nom": "Esso",
-      "marque": "Esso",
-      "adresse": "Via Schlern 3 39040, Castelrotto (BZ)",
-      "gps": [
-        46.54478,
-        11.56243
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "sp95": 1.949,
-      "sp95_mode": "self",
-      "releve": "2026-11-23T07:42"
+      "releve": "2026-11-30T16:51"
     },
     "IT-62759": {
       "pays": "IT",
@@ -573,11 +503,11 @@
         46.57028,
         11.52308
       ],
-      "gazole": 2.2,
+      "gazole": 2.18,
       "gazole_mode": "self",
-      "sp95": 1.94,
+      "sp95": 1.9,
       "sp95_mode": "self",
-      "releve": "2026-11-19T11:07"
+      "releve": "2026-11-30T16:50"
     },
     "IT-45903": {
       "pays": "IT",
@@ -590,12 +520,95 @@
         46.57028,
         11.52308
       ],
-      "gazole": 2.2,
+      "gazole": 2.18,
       "gazole_mode": "self",
-      "gazole_servito": 2.49,
-      "sp95": 1.94,
+      "gazole_servito": 2.39,
+      "sp95": 1.9,
       "sp95_mode": "self",
-      "releve": "2026-11-19T11:07"
+      "releve": "2026-11-30T16:09"
+    },
+    "IT-38788": {
+      "pays": "IT",
+      "id": "38788",
+      "nom": "52575 Chiusa",
+      "marque": "Agip Eni",
+      "adresse": "Piazza Frages 5 39043, Chiusa (BZ)",
+      "gps": [
+        46.63771,
+        11.56111
+      ],
+      "gazole": 2.195,
+      "gazole_mode": "self",
+      "gazole_servito": 2.195,
+      "sp95": 1.915,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T19:16"
+    },
+    "IT-27752": {
+      "pays": "IT",
+      "id": "27752",
+      "nom": "Eni Insam",
+      "marque": "Agip Eni",
+      "adresse": "Statale 242 Di Val Gardena E Passo Sella, Km. 14, Dir. Chiusa - 39046, Ortisei (BZ)",
+      "gps": [
+        46.56792,
+        11.68537
+      ],
+      "gazole": 2.195,
+      "gazole_mode": "self",
+      "gazole_servito": 2.195,
+      "sp95": 1.915,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T17:58"
+    },
+    "IT-53567": {
+      "pays": "IT",
+      "id": "53567",
+      "nom": "Eni Station La Mara",
+      "marque": "Agip Eni",
+      "adresse": "Via Lahner 39 39042, Bressanone (BZ)",
+      "gps": [
+        46.68708,
+        11.63114
+      ],
+      "gazole": 2.195,
+      "gazole_mode": "self",
+      "gazole_servito": 2.195,
+      "sp95": 1.915,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T18:31"
+    },
+    "IT-35174": {
+      "pays": "IT",
+      "id": "35174",
+      "nom": "Gnp Castelrotto",
+      "marque": "GNP",
+      "adresse": "Via Oswald Von Wolkenstein 51 39040, Castelrotto (Bz) 51 39040",
+      "gps": [
+        46.56339,
+        11.5569
+      ],
+      "gazole": 2.197,
+      "gazole_mode": "self",
+      "sp95": 1.917,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T12:05"
+    },
+    "IT-35960": {
+      "pays": "IT",
+      "id": "35960",
+      "nom": "Gnp Laion",
+      "marque": "GNP",
+      "adresse": "Via Novale 118 39040, Laion (Bz) 118 39040",
+      "gps": [
+        46.60202,
+        11.55918
+      ],
+      "gazole": 2.197,
+      "gazole_mode": "self",
+      "sp95": 1.917,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T12:04"
     },
     "IT-33041": {
       "pays": "IT",
@@ -607,30 +620,12 @@
         46.70454,
         11.64918
       ],
-      "gazole": 2.189,
+      "gazole": 2.179,
       "gazole_mode": "self",
-      "gazole_servito": 2.379,
-      "sp95": 1.929,
+      "gazole_servito": 2.369,
+      "sp95": 1.919,
       "sp95_mode": "self",
-      "releve": "2026-11-19T07:23"
-    },
-    "IT-46791": {
-      "pays": "IT",
-      "id": "46791",
-      "nom": "Plose Ovest",
-      "marque": "Tamoil",
-      "autoroute": true,
-      "adresse": "A22 Brennero-Modena, Km. 42, Sud - 39040, Varna (BZ)",
-      "gps": [
-        46.72968,
-        11.64248
-      ],
-      "gazole": 2.19,
-      "gazole_mode": "self",
-      "gazole_servito": 2.489,
-      "sp95": 1.93,
-      "sp95_mode": "self",
-      "releve": "2026-11-22T21:13"
+      "releve": "2026-12-01T08:01"
     },
     "IT-46748": {
       "pays": "IT",
@@ -643,28 +638,12 @@
         46.7323,
         11.64167
       ],
-      "gazole": 2.198,
+      "gazole": 2.179,
       "gazole_mode": "self",
-      "gazole_servito": 2.699,
-      "sp95": 1.938,
+      "gazole_servito": 2.649,
+      "sp95": 1.899,
       "sp95_mode": "self",
-      "releve": "2026-11-21T10:09"
-    },
-    "IT-47626": {
-      "pays": "IT",
-      "id": "47626",
-      "nom": "Distributore Q8 Vandoies",
-      "marque": "Q8",
-      "adresse": "49 Della Pusteria, Km. 13,60, Brunico - 39030, Vandoies (BZ)",
-      "gps": [
-        46.81412,
-        11.72189
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "sp95": 1.999,
-      "sp95_mode": "self",
-      "releve": "2026-11-20T09:11"
+      "releve": "2026-12-01T14:35"
     },
     "IT-50885": {
       "pays": "IT",
@@ -676,196 +655,11 @@
         46.73311,
         11.64954
       ],
-      "gazole": 2.199,
+      "gazole": 2.179,
       "gazole_mode": "self",
-      "sp95": 1.939,
+      "sp95": 1.899,
       "sp95_mode": "self",
-      "releve": "2026-11-23T07:30"
-    },
-    "IT-15777": {
-      "pays": "IT",
-      "id": "15777",
-      "nom": "Oberhammer Renate",
-      "marque": "Api-Ip",
-      "adresse": "Via Pusteria 2 39035, Monguelfo-Tesido (BZ)",
-      "gps": [
-        46.75844,
-        12.1028
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "gazole_servito": 2.199,
-      "sp95": 1.975,
-      "sp95_mode": "self",
-      "releve": "2026-11-18T10:36"
-    },
-    "IT-36546": {
-      "pays": "IT",
-      "id": "36546",
-      "nom": "Q8 Valdaora",
-      "marque": "Q8",
-      "adresse": "Via Stazione 7 39030, Valdaora (BZ)",
-      "gps": [
-        46.76319,
-        12.03198
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "gazole_servito": 2.199,
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-17T09:53"
-    },
-    "IT-45603": {
-      "pays": "IT",
-      "id": "45603",
-      "nom": "Pv Q8 2624",
-      "marque": "Q8",
-      "adresse": "Via Dante 18 39031, Brunico (BZ)",
-      "gps": [
-        46.79794,
-        11.94683
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "gazole_servito": 2.199,
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-19T07:38"
-    },
-    "IT-56986": {
-      "pays": "IT",
-      "id": "56986",
-      "nom": "Enilive Mantana",
-      "marque": "Agip Eni",
-      "adresse": "S.s. 244 Km 1+747 1 39030, San Lorenzo Di Sebato (BZ)",
-      "gps": [
-        46.77632,
-        11.87779
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "gazole_servito": 2.199,
-      "sp95": 1.94,
-      "sp95_mode": "self",
-      "releve": "2026-11-22T09:31"
-    },
-    "IT-35825": {
-      "pays": "IT",
-      "id": "35825",
-      "nom": "Blasbichler",
-      "marque": "Indépendante (pompe blanche)",
-      "adresse": "Strada Del Sole 25 39030, Terento (BZ)",
-      "gps": [
-        46.82981,
-        11.78791
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "gazole_servito": 2.199,
-      "sp95": 1.988,
-      "sp95_mode": "self",
-      "releve": "2026-11-23T06:24"
-    },
-    "IT-61770": {
-      "pays": "IT",
-      "id": "61770",
-      "nom": "Esso",
-      "marque": "Esso",
-      "adresse": "Via Falzes 39030",
-      "gps": [
-        46.81035,
-        11.88199
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "gazole_servito": 2.389,
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-23T07:40"
-    },
-    "IT-50023": {
-      "pays": "IT",
-      "id": "50023",
-      "nom": "Q8 Bressanone",
-      "marque": "Q8",
-      "adresse": "Via Vittorio Veneto 37 39042, Bressanone (BZ)",
-      "gps": [
-        46.70864,
-        11.65184
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-20T15:55"
-    },
-    "IT-35533": {
-      "pays": "IT",
-      "id": "35533",
-      "nom": "Eni",
-      "marque": "Agip Eni",
-      "adresse": "49 Della Pusteria, Km. 59, Est - 39034, Dobbiaco (BZ)",
-      "gps": [
-        46.72887,
-        12.21876
-      ],
-      "gazole": 2.215,
-      "gazole_mode": "self",
-      "gazole_servito": 2.215,
-      "sp95": 1.955,
-      "sp95_mode": "self",
-      "releve": "2026-11-22T21:40"
-    },
-    "IT-35524": {
-      "pays": "IT",
-      "id": "35524",
-      "nom": "Roland Santer & C. Snc",
-      "marque": "Firmin",
-      "adresse": "Via Alemagna 5 39034, Dobbiaco (BZ)",
-      "gps": [
-        46.72157,
-        12.22471
-      ],
-      "gazole": 2.279,
-      "gazole_mode": "self",
-      "gazole_servito": 2.279,
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-21T07:30"
-    },
-    "IT-30245": {
-      "pays": "IT",
-      "id": "30245",
-      "nom": "Cortina D'Ampezzo - Cademai",
-      "marque": "Api-Ip",
-      "adresse": "Ss 51 - Localita Cademai 32043, Cortina D'Ampezzo (BL)",
-      "gps": [
-        46.5517,
-        12.13014
-      ],
-      "gazole": 2.189,
-      "gazole_mode": "self",
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-22T09:04"
-    },
-    "IT-46393": {
-      "pays": "IT",
-      "id": "46393",
-      "nom": "Distributore Q8",
-      "marque": "Q8",
-      "adresse": "Str Catarina Lanz 2 39030, Marebbe (BZ)",
-      "gps": [
-        46.70109,
-        11.92912
-      ],
-      "gazole": 2.199,
-      "gazole_mode": "self",
-      "gazole_servito": 2.199,
-      "sp95": 1.939,
-      "sp95_mode": "self",
-      "releve": "2026-11-20T11:50"
+      "releve": "2026-12-02T07:08"
     },
     "IT-61929": {
       "pays": "IT",
@@ -877,12 +671,131 @@
         46.76961,
         11.65529
       ],
-      "gazole": 2.2,
+      "gazole": 2.18,
       "gazole_mode": "self",
-      "gazole_servito": 2.2,
-      "sp95": 1.94,
+      "gazole_servito": 2.18,
+      "sp95": 1.9,
       "sp95_mode": "self",
-      "releve": "2026-11-20T19:17"
+      "releve": "2026-11-30T13:43"
+    },
+    "IT-46791": {
+      "pays": "IT",
+      "id": "46791",
+      "nom": "Plose Ovest",
+      "marque": "Tamoil",
+      "autoroute": true,
+      "adresse": "A22 Brennero-Modena, Km. 42, Sud - 39040, Varna (BZ)",
+      "gps": [
+        46.72968,
+        11.64248
+      ],
+      "gazole": 2.188,
+      "gazole_mode": "self",
+      "gazole_servito": 2.489,
+      "sp95": 1.899,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T14:33"
+    },
+    "IT-58726": {
+      "pays": "IT",
+      "id": "58726",
+      "nom": "Pv 3138 Brunico",
+      "marque": "Agip Eni",
+      "adresse": "Via San Lorenzo 11 39031, Brunico (BZ)",
+      "gps": [
+        46.79325,
+        11.93093
+      ],
+      "gazole": 2.18,
+      "gazole_mode": "self",
+      "gazole_servito": 2.18,
+      "sp95": 1.9,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T08:35"
+    },
+    "IT-56986": {
+      "pays": "IT",
+      "id": "56986",
+      "nom": "Enilive Mantana",
+      "marque": "Agip Eni",
+      "adresse": "S.s. 244 Km 1+747 1 39030, San Lorenzo Di Sebato (BZ)",
+      "gps": [
+        46.77632,
+        11.87779
+      ],
+      "gazole": 2.18,
+      "gazole_mode": "self",
+      "gazole_servito": 2.18,
+      "sp95": 1.9,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T19:55"
+    },
+    "IT-35825": {
+      "pays": "IT",
+      "id": "35825",
+      "nom": "Blasbichler",
+      "marque": "Indépendante (pompe blanche)",
+      "adresse": "Strada Del Sole 25 39030, Terento (BZ)",
+      "gps": [
+        46.82981,
+        11.78791
+      ],
+      "gazole": 2.189,
+      "gazole_mode": "self",
+      "gazole_servito": 2.189,
+      "sp95": 1.918,
+      "sp95_mode": "self",
+      "releve": "2026-11-26T06:39"
+    },
+    "IT-50023": {
+      "pays": "IT",
+      "id": "50023",
+      "nom": "Q8 Bressanone",
+      "marque": "Q8",
+      "adresse": "Via Vittorio Veneto 37 39042, Bressanone (BZ)",
+      "gps": [
+        46.70864,
+        11.65184
+      ],
+      "gazole": 2.189,
+      "gazole_mode": "self",
+      "sp95": 1.899,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T09:17"
+    },
+    "IT-41821": {
+      "pays": "IT",
+      "id": "41821",
+      "nom": "Eni Nr. 13148",
+      "marque": "Agip Eni",
+      "adresse": "Via Valle Pusteria 30 39030, Chienes (BZ)",
+      "gps": [
+        46.80323,
+        11.84282
+      ],
+      "gazole": 2.195,
+      "gazole_mode": "self",
+      "gazole_servito": 2.195,
+      "sp95": 1.915,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T18:43"
+    },
+    "IT-18861": {
+      "pays": "IT",
+      "id": "18861",
+      "nom": "Agip Tankstelle Rasen",
+      "marque": "Agip Eni",
+      "adresse": "Extra Urbano S.p. 44 0044 160 39030, Rasun Anterselva (Bz) 39030, Rasun-Anterselva (BZ)",
+      "gps": [
+        46.77495,
+        12.04361
+      ],
+      "gazole": 2.195,
+      "gazole_mode": "self",
+      "gazole_servito": 2.195,
+      "sp95": 1.915,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T07:46"
     },
     "IT-47894": {
       "pays": "IT",
@@ -894,12 +807,129 @@
         46.79692,
         11.66865
       ],
-      "gazole": 2.215,
+      "gazole": 2.195,
       "gazole_mode": "self",
-      "gazole_servito": 2.215,
-      "sp95": 1.955,
+      "gazole_servito": 2.195,
+      "sp95": 1.915,
       "sp95_mode": "self",
-      "releve": "2026-11-22T21:38"
+      "releve": "2026-11-30T18:31"
+    },
+    "IT-57756": {
+      "pays": "IT",
+      "id": "57756",
+      "nom": "Esso San Candido",
+      "marque": "Esso",
+      "adresse": "Via Pusteria 1/A 39038, San Candido (BZ)",
+      "gps": [
+        46.7305,
+        12.26635
+      ],
+      "gazole": 2.189,
+      "gazole_mode": "self",
+      "sp95": 1.919,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T09:18"
+    },
+    "IT-35533": {
+      "pays": "IT",
+      "id": "35533",
+      "nom": "Eni",
+      "marque": "Agip Eni",
+      "adresse": "49 Della Pusteria, Km. 59, Est - 39034, Dobbiaco (BZ)",
+      "gps": [
+        46.72887,
+        12.21876
+      ],
+      "gazole": 2.195,
+      "gazole_mode": "self",
+      "gazole_servito": 2.195,
+      "sp95": 1.915,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T16:19"
+    },
+    "IT-35524": {
+      "pays": "IT",
+      "id": "35524",
+      "nom": "Roland Santer & C. Snc",
+      "marque": "Firmin",
+      "adresse": "Via Alemagna 5 39034, Dobbiaco (BZ)",
+      "gps": [
+        46.72157,
+        12.22471
+      ],
+      "gazole": 2.259,
+      "gazole_mode": "self",
+      "gazole_servito": 2.259,
+      "sp95": 1.915,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T07:51"
+    },
+    "IT-46393": {
+      "pays": "IT",
+      "id": "46393",
+      "nom": "Distributore Q8",
+      "marque": "Q8",
+      "adresse": "Str Catarina Lanz 2 39030, Marebbe (BZ)",
+      "gps": [
+        46.70109,
+        11.92912
+      ],
+      "gazole": 2.179,
+      "gazole_mode": "self",
+      "gazole_servito": 2.179,
+      "sp95": 1.899,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T11:54"
+    },
+    "IT-46531": {
+      "pays": "IT",
+      "id": "46531",
+      "nom": "Costantin Cortina",
+      "marque": "Costantin",
+      "adresse": "Via Via Dello Stadio 7 32043, Cortina D'Ampezzo (Bl) 7 32043",
+      "gps": [
+        46.54138,
+        12.13233
+      ],
+      "gazole": 2.18,
+      "gazole_mode": "self",
+      "gazole_servito": 2.18,
+      "sp95": 1.9,
+      "sp95_mode": "self",
+      "releve": "2026-11-28T09:17"
+    },
+    "IT-57857": {
+      "pays": "IT",
+      "id": "57857",
+      "nom": "52671 Cortina D'Ampezzo",
+      "marque": "Agip Eni",
+      "adresse": "Corso Italia 199 70, Cortina D'Ampezzo (BL)",
+      "gps": [
+        46.54081,
+        12.13515
+      ],
+      "gazole": 2.18,
+      "gazole_mode": "self",
+      "gazole_servito": 2.18,
+      "sp95": 1.9,
+      "sp95_mode": "self",
+      "releve": "2026-11-30T14:40"
+    },
+    "IT-30245": {
+      "pays": "IT",
+      "id": "30245",
+      "nom": "Cortina D'Ampezzo - Cademai",
+      "marque": "Api-Ip",
+      "adresse": "Ss 51 - Localita Cademai 32043, Cortina D'Ampezzo (BL)",
+      "gps": [
+        46.5517,
+        12.13014
+      ],
+      "gazole": 2.188,
+      "gazole_mode": "self",
+      "sp95": 1.879,
+      "sp95_mode": "self",
+      "releve": "2026-12-01T19:03"
     },
     "IT-52234": {
       "pays": "IT",
@@ -911,12 +941,12 @@
         46.7203,
         11.65522
       ],
-      "gazole": 2.215,
+      "gazole": 2.195,
       "gazole_mode": "self",
-      "gazole_servito": 2.215,
-      "sp95": 1.955,
+      "gazole_servito": 2.195,
+      "sp95": 1.915,
       "sp95_mode": "self",
-      "releve": "2026-11-20T19:17"
+      "releve": "2026-11-30T20:04"
     },
     "IT-5319": {
       "pays": "IT",
@@ -928,17 +958,21 @@
         46.75956,
         11.63781
       ],
-      "gazole": 2.249,
+      "gazole": 2.239,
       "gazole_mode": "self",
-      "gazole_servito": 2.249,
-      "sp95": 1.989,
+      "gazole_servito": 2.239,
+      "sp95": 1.929,
       "sp95_mode": "self",
-      "releve": "2026-11-23T00:16"
+      "releve": "2026-11-30T19:31"
     }
   },
   "jours": {
     "5-jours": {
       "1": [
+        {
+          "id": "FR-34400018",
+          "km": 3.4
+        },
         {
           "id": "FR-30900018",
           "km": 0.4
@@ -956,39 +990,39 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.4
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.7
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
+        },
+        {
+          "id": "FR-13300010",
+          "km": 0.9
         },
         {
           "id": "FR-13090018",
           "km": 3.5
         },
         {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
-        },
-        {
           "id": "FR-13100015",
           "km": 1.7
         },
         {
-          "id": "FR-6110009",
-          "km": 0.1
+          "id": "FR-13130006",
+          "km": 4.6
         }
       ],
       "2": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 4
@@ -998,44 +1032,40 @@
           "km": 3.4
         },
         {
-          "id": "IT-22755",
-          "km": 3
+          "id": "IT-50291",
+          "km": 2.7
         },
         {
-          "id": "IT-40641",
-          "km": 1.5
+          "id": "IT-11532",
+          "km": 2.7
+        },
+        {
+          "id": "IT-48822",
+          "km": 1.8
+        },
+        {
+          "id": "IT-7258",
+          "km": 0.5
+        },
+        {
+          "id": "IT-11528",
+          "km": 0.7
+        },
+        {
+          "id": "IT-6471",
+          "km": 2.3
         },
         {
           "id": "IT-59186",
           "km": 2.8
         },
         {
-          "id": "IT-4954",
-          "km": 3.1
+          "id": "IT-26469",
+          "km": 2.8
         },
         {
-          "id": "IT-33147",
-          "km": 4
-        },
-        {
-          "id": "IT-28253",
-          "km": 4.2
-        },
-        {
-          "id": "IT-46495",
-          "km": 3
-        },
-        {
-          "id": "IT-49972",
-          "km": 0.9
-        },
-        {
-          "id": "IT-55951",
-          "km": 0.4
-        },
-        {
-          "id": "IT-59446",
-          "km": 0.5
+          "id": "IT-45844",
+          "km": 4.5
         }
       ],
       "3": [
@@ -1050,40 +1080,20 @@
           "km": 0
         },
         {
-          "id": "IT-35174",
-          "km": 0
-        },
-        {
-          "id": "IT-35960",
-          "km": 0
-        },
-        {
           "id": "IT-4401",
           "km": 1.4
-        },
-        {
-          "id": "IT-63733",
-          "km": 0.2
-        },
-        {
-          "id": "IT-13692",
-          "km": 0
         },
         {
           "id": "IT-11543",
           "km": 0
         },
         {
-          "id": "IT-8134",
-          "km": 0
+          "id": "IT-63733",
+          "km": 0.2
         },
         {
           "id": "IT-62758",
           "km": 0.3
-        },
-        {
-          "id": "IT-7806",
-          "km": 0.7
         },
         {
           "id": "IT-62759",
@@ -1092,9 +1102,33 @@
         {
           "id": "IT-45903",
           "km": 0.3
+        },
+        {
+          "id": "IT-38788",
+          "km": 0
+        },
+        {
+          "id": "IT-27752",
+          "km": 0.7
+        },
+        {
+          "id": "IT-53567",
+          "km": 3.9
+        },
+        {
+          "id": "IT-35174",
+          "km": 0
+        },
+        {
+          "id": "IT-35960",
+          "km": 0
         }
       ],
       "5": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 4
@@ -1102,6 +1136,10 @@
         {
           "id": "IT-55904",
           "km": 3.4
+        },
+        {
+          "id": "FR-34400018",
+          "km": 3.5
         },
         {
           "id": "FR-30900017",
@@ -1120,34 +1158,30 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.5
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.8
+          "id": "FR-6250010",
+          "km": 0.2
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
         },
         {
-          "id": "FR-13090018",
-          "km": 3.5
-        },
-        {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 1
+          "id": "FR-13300010",
+          "km": 0.8
         }
       ]
     },
     "7-jours": {
       "1": [
         {
+          "id": "FR-34400018",
+          "km": 3.4
+        },
+        {
           "id": "FR-30900018",
           "km": 0.4
         },
@@ -1164,39 +1198,39 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.4
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.7
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
+        },
+        {
+          "id": "FR-13300010",
+          "km": 0.9
         },
         {
           "id": "FR-13090018",
           "km": 3.5
         },
         {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
-        },
-        {
           "id": "FR-13100015",
           "km": 1.7
         },
         {
-          "id": "FR-6110009",
-          "km": 0.1
+          "id": "FR-13130006",
+          "km": 4.6
         }
       ],
       "2": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 4
@@ -1206,44 +1240,40 @@
           "km": 3.4
         },
         {
-          "id": "IT-22755",
-          "km": 3
+          "id": "IT-50291",
+          "km": 2.7
         },
         {
-          "id": "IT-40641",
-          "km": 1.5
+          "id": "IT-11532",
+          "km": 2.7
+        },
+        {
+          "id": "IT-48822",
+          "km": 1.8
+        },
+        {
+          "id": "IT-7258",
+          "km": 0.5
+        },
+        {
+          "id": "IT-11528",
+          "km": 0.7
+        },
+        {
+          "id": "IT-6471",
+          "km": 2.3
         },
         {
           "id": "IT-59186",
           "km": 2.8
         },
         {
-          "id": "IT-4954",
-          "km": 3.1
+          "id": "IT-26469",
+          "km": 2.8
         },
         {
-          "id": "IT-33147",
-          "km": 4
-        },
-        {
-          "id": "IT-28253",
-          "km": 4.2
-        },
-        {
-          "id": "IT-46495",
-          "km": 3
-        },
-        {
-          "id": "IT-49972",
-          "km": 0.9
-        },
-        {
-          "id": "IT-55951",
-          "km": 0.4
-        },
-        {
-          "id": "IT-59446",
-          "km": 0.5
+          "id": "IT-45844",
+          "km": 4.5
         }
       ],
       "3": [
@@ -1258,35 +1288,11 @@
           "km": 0
         },
         {
-          "id": "IT-35174",
-          "km": 0
-        },
-        {
-          "id": "IT-35960",
-          "km": 0
-        },
-        {
           "id": "IT-4401",
           "km": 1
         },
         {
-          "id": "IT-63733",
-          "km": 0.2
-        },
-        {
           "id": "IT-33041",
-          "km": 0
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.1
-        },
-        {
-          "id": "IT-46748",
-          "km": 0.1
-        },
-        {
-          "id": "IT-13692",
           "km": 0
         },
         {
@@ -1294,65 +1300,93 @@
           "km": 0
         },
         {
-          "id": "IT-8134",
-          "km": 0
+          "id": "IT-46748",
+          "km": 0.1
+        },
+        {
+          "id": "IT-63733",
+          "km": 0.2
         },
         {
           "id": "IT-62758",
           "km": 0.3
+        },
+        {
+          "id": "IT-50885",
+          "km": 0.5
+        },
+        {
+          "id": "IT-62759",
+          "km": 0.3
+        },
+        {
+          "id": "IT-45903",
+          "km": 0.3
+        },
+        {
+          "id": "IT-61929",
+          "km": 1.7
+        },
+        {
+          "id": "IT-46791",
+          "km": 0.1
         }
       ],
       "5": [
         {
-          "id": "IT-33041",
-          "km": 3.1
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.6
+          "id": "IT-50885",
+          "km": 0
         },
         {
           "id": "IT-46748",
           "km": 0.4
         },
         {
-          "id": "IT-47626",
-          "km": 0
+          "id": "IT-33041",
+          "km": 3.1
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-15777",
-          "km": 0.5
-        },
-        {
-          "id": "IT-36546",
+          "id": "IT-58726",
           "km": 1
-        },
-        {
-          "id": "IT-45603",
-          "km": 1.1
         },
         {
           "id": "IT-56986",
           "km": 1.4
         },
         {
+          "id": "IT-46791",
+          "km": 0.6
+        },
+        {
           "id": "IT-35825",
           "km": 2
         },
         {
-          "id": "IT-61770",
-          "km": 2.2
-        },
-        {
           "id": "IT-50023",
           "km": 2.6
+        },
+        {
+          "id": "IT-41821",
+          "km": 0
+        },
+        {
+          "id": "IT-18861",
+          "km": 0
+        },
+        {
+          "id": "IT-47894",
+          "km": 0.1
         }
       ],
       "6": [
+        {
+          "id": "IT-57756",
+          "km": 3.3
+        },
         {
           "id": "IT-35533",
           "km": 0
@@ -1364,12 +1398,20 @@
       ],
       "7": [
         {
+          "id": "IT-43439",
+          "km": 0
+        },
+        {
           "id": "IT-6506",
           "km": 4
         },
         {
           "id": "IT-55904",
           "km": 3.2
+        },
+        {
+          "id": "FR-34400018",
+          "km": 3.4
         },
         {
           "id": "FR-30900018",
@@ -1388,33 +1430,29 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.4
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.8
-        },
-        {
-          "id": "FR-30900023",
+          "id": "FR-6250010",
           "km": 0.2
         },
         {
-          "id": "FR-13090018",
-          "km": 3.6
+          "id": "FR-6150008",
+          "km": 0.8
         },
         {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
+          "id": "FR-13300010",
+          "km": 0.8
         }
       ]
     },
     "8-jours": {
       "1": [
+        {
+          "id": "FR-34400018",
+          "km": 3.5
+        },
         {
           "id": "FR-30900018",
           "km": 0.4
@@ -1432,39 +1470,39 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.5
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.8
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.4
+          "id": "FR-6150008",
+          "km": 0.9
+        },
+        {
+          "id": "FR-13300010",
+          "km": 0.8
         },
         {
           "id": "FR-13090018",
           "km": 3.5
         },
         {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 1
-        },
-        {
           "id": "FR-13100015",
           "km": 1.6
         },
         {
-          "id": "FR-6110009",
-          "km": 0.1
+          "id": "FR-13130006",
+          "km": 4.7
         }
       ],
       "2": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 4
@@ -1474,44 +1512,40 @@
           "km": 3.4
         },
         {
-          "id": "IT-22755",
-          "km": 3
+          "id": "IT-50291",
+          "km": 2.7
         },
         {
-          "id": "IT-40641",
-          "km": 1.5
+          "id": "IT-11532",
+          "km": 2.7
+        },
+        {
+          "id": "IT-48822",
+          "km": 1.8
+        },
+        {
+          "id": "IT-7258",
+          "km": 0.5
+        },
+        {
+          "id": "IT-11528",
+          "km": 0.7
+        },
+        {
+          "id": "IT-6471",
+          "km": 2.3
         },
         {
           "id": "IT-59186",
           "km": 2.8
         },
         {
-          "id": "IT-4954",
-          "km": 3.1
+          "id": "IT-26469",
+          "km": 2.8
         },
         {
-          "id": "IT-33147",
-          "km": 4
-        },
-        {
-          "id": "IT-28253",
-          "km": 4.2
-        },
-        {
-          "id": "IT-46495",
-          "km": 3
-        },
-        {
-          "id": "IT-49972",
-          "km": 0.9
-        },
-        {
-          "id": "IT-55951",
-          "km": 0.4
-        },
-        {
-          "id": "IT-59446",
-          "km": 0.5
+          "id": "IT-45844",
+          "km": 4.5
         }
       ],
       "3": [
@@ -1526,35 +1560,7 @@
           "km": 0
         },
         {
-          "id": "IT-35174",
-          "km": 0
-        },
-        {
-          "id": "IT-35960",
-          "km": 0
-        },
-        {
           "id": "IT-4401",
-          "km": 0
-        },
-        {
-          "id": "IT-63733",
-          "km": 0.2
-        },
-        {
-          "id": "IT-33041",
-          "km": 0.7
-        },
-        {
-          "id": "IT-46791",
-          "km": 2.6
-        },
-        {
-          "id": "IT-46748",
-          "km": 2.9
-        },
-        {
-          "id": "IT-13692",
           "km": 0
         },
         {
@@ -1562,12 +1568,40 @@
           "km": 0
         },
         {
-          "id": "IT-8134",
-          "km": 0
+          "id": "IT-63733",
+          "km": 0.2
         },
         {
           "id": "IT-62758",
           "km": 0.3
+        },
+        {
+          "id": "IT-33041",
+          "km": 0.7
+        },
+        {
+          "id": "IT-46748",
+          "km": 2.9
+        },
+        {
+          "id": "IT-50885",
+          "km": 3.1
+        },
+        {
+          "id": "IT-62759",
+          "km": 0.3
+        },
+        {
+          "id": "IT-45903",
+          "km": 0.3
+        },
+        {
+          "id": "IT-46791",
+          "km": 2.6
+        },
+        {
+          "id": "IT-50023",
+          "km": 1
         }
       ],
       "5": [
@@ -1576,23 +1610,23 @@
           "km": 4.3
         },
         {
-          "id": "IT-30245",
-          "km": 0
+          "id": "IT-50885",
+          "km": 0.1
         },
         {
           "id": "IT-33041",
           "km": 0.3
         },
         {
-          "id": "IT-46791",
-          "km": 0.6
-        },
-        {
           "id": "IT-46748",
           "km": 0.6
         },
         {
-          "id": "IT-47626",
+          "id": "IT-46393",
+          "km": 2.8
+        },
+        {
+          "id": "IT-46531",
           "km": 0
         },
         {
@@ -1600,27 +1634,31 @@
           "km": 0
         },
         {
-          "id": "IT-50885",
-          "km": 0.1
+          "id": "IT-57857",
+          "km": 0.2
         },
         {
-          "id": "IT-50023",
-          "km": 0.3
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-35825",
-          "km": 2
+          "id": "IT-58726",
+          "km": 3.6
         },
         {
-          "id": "IT-61770",
-          "km": 2.2
+          "id": "IT-30245",
+          "km": 0
         },
         {
-          "id": "IT-46393",
-          "km": 2.8
+          "id": "IT-46791",
+          "km": 0.6
         }
       ],
       "6": [
+        {
+          "id": "IT-57756",
+          "km": 3.3
+        },
         {
           "id": "IT-35533",
           "km": 0
@@ -1636,57 +1674,65 @@
           "km": 4.4
         },
         {
-          "id": "IT-33041",
-          "km": 0.2
+          "id": "IT-50885",
+          "km": 0.1
         },
         {
-          "id": "IT-46791",
-          "km": 0.6
+          "id": "IT-33041",
+          "km": 0.2
         },
         {
           "id": "IT-46748",
           "km": 0.6
         },
         {
-          "id": "IT-47626",
-          "km": 0
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-50885",
-          "km": 0.1
-        },
-        {
-          "id": "IT-50023",
-          "km": 0.3
-        },
-        {
-          "id": "IT-15777",
-          "km": 0.5
-        },
-        {
-          "id": "IT-36546",
+          "id": "IT-58726",
           "km": 1
-        },
-        {
-          "id": "IT-45603",
-          "km": 1.1
         },
         {
           "id": "IT-56986",
           "km": 1.4
         },
         {
+          "id": "IT-46791",
+          "km": 0.6
+        },
+        {
+          "id": "IT-50023",
+          "km": 0.3
+        },
+        {
           "id": "IT-35825",
           "km": 2
+        },
+        {
+          "id": "IT-52234",
+          "km": 0
+        },
+        {
+          "id": "IT-41821",
+          "km": 0
         }
       ],
       "8": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 4
         },
         {
           "id": "IT-55904",
+          "km": 3.4
+        },
+        {
+          "id": "FR-34400018",
           "km": 3.4
         },
         {
@@ -1706,34 +1752,30 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.4
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.7
+          "id": "FR-6250010",
+          "km": 0.2
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
-        },
-        {
-          "id": "FR-13090018",
-          "km": 3.5
-        },
-        {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
+          "id": "FR-6150008",
           "km": 0.9
+        },
+        {
+          "id": "FR-13300010",
+          "km": 0.7
         }
       ]
     },
     "10-jours": {
       "1": [
         {
+          "id": "FR-34400018",
+          "km": 3.4
+        },
+        {
           "id": "FR-30900018",
           "km": 0.4
         },
@@ -1750,39 +1792,39 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.4
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.7
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
+        },
+        {
+          "id": "FR-13300010",
+          "km": 0.9
         },
         {
           "id": "FR-13090018",
           "km": 3.5
         },
         {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
-        },
-        {
           "id": "FR-13100015",
           "km": 1.7
         },
         {
-          "id": "FR-6110009",
-          "km": 0.1
+          "id": "FR-13130006",
+          "km": 4.6
         }
       ],
       "2": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 4
@@ -1792,44 +1834,40 @@
           "km": 3.4
         },
         {
-          "id": "IT-22755",
-          "km": 3
+          "id": "IT-50291",
+          "km": 2.7
         },
         {
-          "id": "IT-40641",
-          "km": 1.5
+          "id": "IT-11532",
+          "km": 2.7
+        },
+        {
+          "id": "IT-48822",
+          "km": 1.8
+        },
+        {
+          "id": "IT-7258",
+          "km": 0.5
+        },
+        {
+          "id": "IT-11528",
+          "km": 0.7
+        },
+        {
+          "id": "IT-6471",
+          "km": 2.3
         },
         {
           "id": "IT-59186",
           "km": 2.8
         },
         {
-          "id": "IT-4954",
-          "km": 3.1
+          "id": "IT-26469",
+          "km": 2.8
         },
         {
-          "id": "IT-33147",
-          "km": 4
-        },
-        {
-          "id": "IT-28253",
-          "km": 4.2
-        },
-        {
-          "id": "IT-46495",
-          "km": 3
-        },
-        {
-          "id": "IT-49972",
-          "km": 0.9
-        },
-        {
-          "id": "IT-55951",
-          "km": 0.4
-        },
-        {
-          "id": "IT-59446",
-          "km": 0.5
+          "id": "IT-45844",
+          "km": 4.5
         }
       ],
       "3": [
@@ -1850,35 +1888,11 @@
           "km": 0
         },
         {
-          "id": "IT-35174",
-          "km": 0
-        },
-        {
-          "id": "IT-35960",
-          "km": 0
-        },
-        {
           "id": "IT-4401",
           "km": 1
         },
         {
-          "id": "IT-63733",
-          "km": 0.2
-        },
-        {
           "id": "IT-33041",
-          "km": 0
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.1
-        },
-        {
-          "id": "IT-46748",
-          "km": 0.1
-        },
-        {
-          "id": "IT-13692",
           "km": 0
         },
         {
@@ -1886,65 +1900,93 @@
           "km": 0
         },
         {
-          "id": "IT-8134",
-          "km": 0
+          "id": "IT-46748",
+          "km": 0.1
+        },
+        {
+          "id": "IT-63733",
+          "km": 0.2
         },
         {
           "id": "IT-62758",
           "km": 0.3
+        },
+        {
+          "id": "IT-50885",
+          "km": 0.5
+        },
+        {
+          "id": "IT-62759",
+          "km": 0.3
+        },
+        {
+          "id": "IT-45903",
+          "km": 0.3
+        },
+        {
+          "id": "IT-61929",
+          "km": 1.7
+        },
+        {
+          "id": "IT-46791",
+          "km": 0.1
         }
       ],
       "6": [
         {
-          "id": "IT-33041",
-          "km": 3.1
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.6
+          "id": "IT-50885",
+          "km": 0
         },
         {
           "id": "IT-46748",
           "km": 0.4
         },
         {
-          "id": "IT-47626",
-          "km": 0
+          "id": "IT-33041",
+          "km": 3.1
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-15777",
-          "km": 0.5
-        },
-        {
-          "id": "IT-36546",
+          "id": "IT-58726",
           "km": 1
-        },
-        {
-          "id": "IT-45603",
-          "km": 1.1
         },
         {
           "id": "IT-56986",
           "km": 1.4
         },
         {
+          "id": "IT-46791",
+          "km": 0.6
+        },
+        {
           "id": "IT-35825",
           "km": 2
         },
         {
-          "id": "IT-61770",
-          "km": 2.2
-        },
-        {
           "id": "IT-50023",
           "km": 2.6
+        },
+        {
+          "id": "IT-41821",
+          "km": 0
+        },
+        {
+          "id": "IT-18861",
+          "km": 0
+        },
+        {
+          "id": "IT-47894",
+          "km": 0.1
         }
       ],
       "7": [
+        {
+          "id": "IT-57756",
+          "km": 3.3
+        },
         {
           "id": "IT-35533",
           "km": 0
@@ -1966,55 +2008,59 @@
       ],
       "9": [
         {
-          "id": "IT-33041",
-          "km": 3.1
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.6
+          "id": "IT-50885",
+          "km": 0
         },
         {
           "id": "IT-46748",
           "km": 0.4
         },
         {
-          "id": "IT-47626",
-          "km": 0
+          "id": "IT-33041",
+          "km": 3.1
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-15777",
-          "km": 0.5
-        },
-        {
-          "id": "IT-36546",
+          "id": "IT-58726",
           "km": 1
-        },
-        {
-          "id": "IT-45603",
-          "km": 1.1
         },
         {
           "id": "IT-56986",
           "km": 1.4
         },
         {
+          "id": "IT-46791",
+          "km": 0.6
+        },
+        {
           "id": "IT-35825",
           "km": 2
         },
         {
-          "id": "IT-61770",
-          "km": 2.2
-        },
-        {
           "id": "IT-50023",
           "km": 2.6
+        },
+        {
+          "id": "IT-41821",
+          "km": 0
+        },
+        {
+          "id": "IT-47894",
+          "km": 0.1
+        },
+        {
+          "id": "IT-18861",
+          "km": 0.3
         }
       ],
       "10": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 3.9
@@ -2022,6 +2068,10 @@
         {
           "id": "IT-55904",
           "km": 3.3
+        },
+        {
+          "id": "FR-34400018",
+          "km": 3.5
         },
         {
           "id": "FR-30900018",
@@ -2040,34 +2090,30 @@
           "km": 2.3
         },
         {
-          "id": "FR-34400018",
-          "km": 3.5
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.8
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
         },
         {
-          "id": "FR-13090018",
-          "km": 3.6
-        },
-        {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
+          "id": "FR-13300010",
+          "km": 0.8
         }
       ]
     },
     "14-jours": {
       "1": [
         {
+          "id": "FR-34400018",
+          "km": 3.4
+        },
+        {
           "id": "FR-30900018",
           "km": 0.4
         },
@@ -2084,39 +2130,39 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.4
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.7
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
+        },
+        {
+          "id": "FR-13300010",
+          "km": 0.9
         },
         {
           "id": "FR-13090018",
           "km": 3.5
         },
         {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
-        },
-        {
           "id": "FR-13100015",
           "km": 1.7
         },
         {
-          "id": "FR-6110009",
-          "km": 0.1
+          "id": "FR-13130006",
+          "km": 4.6
         }
       ],
       "2": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 4
@@ -2126,44 +2172,40 @@
           "km": 3.4
         },
         {
-          "id": "IT-22755",
-          "km": 3
+          "id": "IT-50291",
+          "km": 2.7
         },
         {
-          "id": "IT-40641",
-          "km": 1.5
+          "id": "IT-11532",
+          "km": 2.7
+        },
+        {
+          "id": "IT-48822",
+          "km": 1.8
+        },
+        {
+          "id": "IT-7258",
+          "km": 0.5
+        },
+        {
+          "id": "IT-11528",
+          "km": 0.7
+        },
+        {
+          "id": "IT-6471",
+          "km": 2.3
         },
         {
           "id": "IT-59186",
           "km": 2.8
         },
         {
-          "id": "IT-4954",
-          "km": 3.1
+          "id": "IT-26469",
+          "km": 2.8
         },
         {
-          "id": "IT-33147",
-          "km": 4
-        },
-        {
-          "id": "IT-28253",
-          "km": 4.2
-        },
-        {
-          "id": "IT-46495",
-          "km": 3
-        },
-        {
-          "id": "IT-49972",
-          "km": 0.9
-        },
-        {
-          "id": "IT-55951",
-          "km": 0.4
-        },
-        {
-          "id": "IT-59446",
-          "km": 0.5
+          "id": "IT-45844",
+          "km": 4.5
         }
       ],
       "3": [
@@ -2184,35 +2226,11 @@
           "km": 0
         },
         {
-          "id": "IT-35174",
-          "km": 0
-        },
-        {
-          "id": "IT-35960",
-          "km": 0
-        },
-        {
           "id": "IT-4401",
           "km": 1
         },
         {
-          "id": "IT-63733",
-          "km": 0.2
-        },
-        {
           "id": "IT-33041",
-          "km": 0
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.1
-        },
-        {
-          "id": "IT-46748",
-          "km": 0.3
-        },
-        {
-          "id": "IT-13692",
           "km": 0
         },
         {
@@ -2220,19 +2238,39 @@
           "km": 0
         },
         {
-          "id": "IT-8134",
+          "id": "IT-50885",
           "km": 0
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-63733",
+          "km": 0.2
+        },
+        {
+          "id": "IT-62758",
+          "km": 0.3
+        },
+        {
+          "id": "IT-46748",
+          "km": 0.3
+        },
+        {
+          "id": "IT-62759",
+          "km": 0.3
+        },
+        {
+          "id": "IT-45903",
+          "km": 0.3
+        },
+        {
+          "id": "IT-61929",
+          "km": 1.7
+        },
+        {
+          "id": "IT-46791",
+          "km": 0.1
         }
       ],
       "6": [
-        {
-          "id": "IT-46791",
-          "km": 3.6
-        },
         {
           "id": "IT-46748",
           "km": 3.3
@@ -2244,6 +2282,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2260,10 +2302,6 @@
       ],
       "7": [
         {
-          "id": "IT-46791",
-          "km": 3.6
-        },
-        {
           "id": "IT-46748",
           "km": 3.3
         },
@@ -2274,6 +2312,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2290,55 +2332,59 @@
       ],
       "8": [
         {
-          "id": "IT-33041",
-          "km": 3.1
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.6
+          "id": "IT-50885",
+          "km": 0
         },
         {
           "id": "IT-46748",
           "km": 0.4
         },
         {
-          "id": "IT-47626",
-          "km": 0
+          "id": "IT-33041",
+          "km": 3.1
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-15777",
-          "km": 0.5
-        },
-        {
-          "id": "IT-36546",
+          "id": "IT-58726",
           "km": 1
-        },
-        {
-          "id": "IT-45603",
-          "km": 1.1
         },
         {
           "id": "IT-56986",
           "km": 1.4
         },
         {
+          "id": "IT-46791",
+          "km": 0.6
+        },
+        {
           "id": "IT-35825",
           "km": 2
         },
         {
-          "id": "IT-61770",
-          "km": 2.2
-        },
-        {
           "id": "IT-50023",
           "km": 2.6
+        },
+        {
+          "id": "IT-41821",
+          "km": 0
+        },
+        {
+          "id": "IT-18861",
+          "km": 0
+        },
+        {
+          "id": "IT-47894",
+          "km": 0.1
         }
       ],
       "9": [
+        {
+          "id": "IT-57756",
+          "km": 3.3
+        },
         {
           "id": "IT-35533",
           "km": 0
@@ -2360,59 +2406,55 @@
       ],
       "11": [
         {
-          "id": "IT-33041",
-          "km": 3.1
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.6
+          "id": "IT-50885",
+          "km": 0
         },
         {
           "id": "IT-46748",
           "km": 0.4
         },
         {
-          "id": "IT-47626",
-          "km": 0
+          "id": "IT-33041",
+          "km": 3.1
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-15777",
-          "km": 0.5
-        },
-        {
-          "id": "IT-36546",
+          "id": "IT-58726",
           "km": 1
-        },
-        {
-          "id": "IT-45603",
-          "km": 1.1
         },
         {
           "id": "IT-56986",
           "km": 1.4
         },
         {
+          "id": "IT-46791",
+          "km": 0.6
+        },
+        {
           "id": "IT-35825",
           "km": 2
         },
         {
-          "id": "IT-61770",
-          "km": 2.2
-        },
-        {
           "id": "IT-50023",
           "km": 2.6
+        },
+        {
+          "id": "IT-41821",
+          "km": 0
+        },
+        {
+          "id": "IT-47894",
+          "km": 0.1
+        },
+        {
+          "id": "IT-18861",
+          "km": 0.3
         }
       ],
       "12": [
-        {
-          "id": "IT-46791",
-          "km": 3.6
-        },
         {
           "id": "IT-46748",
           "km": 3.3
@@ -2424,6 +2466,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2440,10 +2486,6 @@
       ],
       "13": [
         {
-          "id": "IT-46791",
-          "km": 3.6
-        },
-        {
           "id": "IT-46748",
           "km": 3.3
         },
@@ -2454,6 +2496,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2470,12 +2516,20 @@
       ],
       "14": [
         {
+          "id": "IT-43439",
+          "km": 0
+        },
+        {
           "id": "IT-6506",
           "km": 3.9
         },
         {
           "id": "IT-55904",
           "km": 3.3
+        },
+        {
+          "id": "FR-34400018",
+          "km": 3.5
         },
         {
           "id": "FR-30900018",
@@ -2494,33 +2548,29 @@
           "km": 2.3
         },
         {
-          "id": "FR-34400018",
-          "km": 3.5
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.8
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
         },
         {
-          "id": "FR-13090018",
-          "km": 3.6
-        },
-        {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
+          "id": "FR-13300010",
+          "km": 0.8
         }
       ]
     },
     "16-jours": {
       "1": [
+        {
+          "id": "FR-34400018",
+          "km": 3.4
+        },
         {
           "id": "FR-30900018",
           "km": 0.4
@@ -2538,39 +2588,39 @@
           "km": 2.2
         },
         {
-          "id": "FR-34400018",
-          "km": 3.4
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.7
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
+        },
+        {
+          "id": "FR-13300010",
+          "km": 0.9
         },
         {
           "id": "FR-13090018",
           "km": 3.5
         },
         {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
-        },
-        {
           "id": "FR-13100015",
           "km": 1.7
         },
         {
-          "id": "FR-6110009",
-          "km": 0.1
+          "id": "FR-13130006",
+          "km": 4.6
         }
       ],
       "2": [
+        {
+          "id": "IT-43439",
+          "km": 0
+        },
         {
           "id": "IT-6506",
           "km": 4
@@ -2580,44 +2630,40 @@
           "km": 3.4
         },
         {
-          "id": "IT-22755",
-          "km": 3
+          "id": "IT-50291",
+          "km": 2.7
         },
         {
-          "id": "IT-40641",
-          "km": 1.5
+          "id": "IT-11532",
+          "km": 2.7
+        },
+        {
+          "id": "IT-48822",
+          "km": 1.8
+        },
+        {
+          "id": "IT-7258",
+          "km": 0.5
+        },
+        {
+          "id": "IT-11528",
+          "km": 0.7
+        },
+        {
+          "id": "IT-6471",
+          "km": 2.3
         },
         {
           "id": "IT-59186",
           "km": 2.8
         },
         {
-          "id": "IT-4954",
-          "km": 3.1
+          "id": "IT-26469",
+          "km": 2.8
         },
         {
-          "id": "IT-33147",
-          "km": 4
-        },
-        {
-          "id": "IT-28253",
-          "km": 4.2
-        },
-        {
-          "id": "IT-46495",
-          "km": 3
-        },
-        {
-          "id": "IT-49972",
-          "km": 0.9
-        },
-        {
-          "id": "IT-55951",
-          "km": 0.4
-        },
-        {
-          "id": "IT-59446",
-          "km": 0.5
+          "id": "IT-45844",
+          "km": 4.5
         }
       ],
       "3": [
@@ -2638,35 +2684,11 @@
           "km": 0
         },
         {
-          "id": "IT-35174",
-          "km": 0
-        },
-        {
-          "id": "IT-35960",
-          "km": 0
-        },
-        {
           "id": "IT-4401",
           "km": 1
         },
         {
-          "id": "IT-63733",
-          "km": 0.2
-        },
-        {
           "id": "IT-33041",
-          "km": 0
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.1
-        },
-        {
-          "id": "IT-46748",
-          "km": 0.3
-        },
-        {
-          "id": "IT-13692",
           "km": 0
         },
         {
@@ -2674,19 +2696,39 @@
           "km": 0
         },
         {
-          "id": "IT-8134",
+          "id": "IT-50885",
           "km": 0
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-63733",
+          "km": 0.2
+        },
+        {
+          "id": "IT-62758",
+          "km": 0.3
+        },
+        {
+          "id": "IT-46748",
+          "km": 0.3
+        },
+        {
+          "id": "IT-62759",
+          "km": 0.3
+        },
+        {
+          "id": "IT-45903",
+          "km": 0.3
+        },
+        {
+          "id": "IT-61929",
+          "km": 1.7
+        },
+        {
+          "id": "IT-46791",
+          "km": 0.1
         }
       ],
       "6": [
-        {
-          "id": "IT-46791",
-          "km": 3.6
-        },
         {
           "id": "IT-46748",
           "km": 3.3
@@ -2698,6 +2740,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2714,10 +2760,6 @@
       ],
       "7": [
         {
-          "id": "IT-46791",
-          "km": 3.6
-        },
-        {
           "id": "IT-46748",
           "km": 3.3
         },
@@ -2728,6 +2770,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2744,10 +2790,6 @@
       ],
       "8": [
         {
-          "id": "IT-46791",
-          "km": 3.6
-        },
-        {
           "id": "IT-46748",
           "km": 3.3
         },
@@ -2758,6 +2800,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2774,55 +2820,59 @@
       ],
       "9": [
         {
-          "id": "IT-33041",
-          "km": 3.1
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.6
+          "id": "IT-50885",
+          "km": 0
         },
         {
           "id": "IT-46748",
           "km": 0.4
         },
         {
-          "id": "IT-47626",
-          "km": 0
+          "id": "IT-33041",
+          "km": 3.1
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-15777",
-          "km": 0.5
-        },
-        {
-          "id": "IT-36546",
+          "id": "IT-58726",
           "km": 1
-        },
-        {
-          "id": "IT-45603",
-          "km": 1.1
         },
         {
           "id": "IT-56986",
           "km": 1.4
         },
         {
+          "id": "IT-46791",
+          "km": 0.6
+        },
+        {
           "id": "IT-35825",
           "km": 2
         },
         {
-          "id": "IT-61770",
-          "km": 2.2
-        },
-        {
           "id": "IT-50023",
           "km": 2.6
+        },
+        {
+          "id": "IT-41821",
+          "km": 0
+        },
+        {
+          "id": "IT-18861",
+          "km": 0
+        },
+        {
+          "id": "IT-47894",
+          "km": 0.1
         }
       ],
       "10": [
+        {
+          "id": "IT-57756",
+          "km": 3.3
+        },
         {
           "id": "IT-35533",
           "km": 0
@@ -2844,59 +2894,55 @@
       ],
       "12": [
         {
-          "id": "IT-33041",
-          "km": 3.1
-        },
-        {
-          "id": "IT-46791",
-          "km": 0.6
+          "id": "IT-50885",
+          "km": 0
         },
         {
           "id": "IT-46748",
           "km": 0.4
         },
         {
-          "id": "IT-47626",
-          "km": 0
+          "id": "IT-33041",
+          "km": 3.1
         },
         {
-          "id": "IT-50885",
-          "km": 0
+          "id": "IT-61929",
+          "km": 0.6
         },
         {
-          "id": "IT-15777",
-          "km": 0.5
-        },
-        {
-          "id": "IT-36546",
+          "id": "IT-58726",
           "km": 1
-        },
-        {
-          "id": "IT-45603",
-          "km": 1.1
         },
         {
           "id": "IT-56986",
           "km": 1.4
         },
         {
+          "id": "IT-46791",
+          "km": 0.6
+        },
+        {
           "id": "IT-35825",
           "km": 2
         },
         {
-          "id": "IT-61770",
-          "km": 2.2
-        },
-        {
           "id": "IT-50023",
           "km": 2.6
+        },
+        {
+          "id": "IT-41821",
+          "km": 0
+        },
+        {
+          "id": "IT-47894",
+          "km": 0.1
+        },
+        {
+          "id": "IT-18861",
+          "km": 0.3
         }
       ],
       "13": [
-        {
-          "id": "IT-46791",
-          "km": 3.6
-        },
         {
           "id": "IT-46748",
           "km": 3.3
@@ -2908,6 +2954,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2924,10 +2974,6 @@
       ],
       "14": [
         {
-          "id": "IT-46791",
-          "km": 3.6
-        },
-        {
           "id": "IT-46748",
           "km": 3.3
         },
@@ -2938,6 +2984,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2954,10 +3004,6 @@
       ],
       "15": [
         {
-          "id": "IT-46791",
-          "km": 3.6
-        },
-        {
           "id": "IT-46748",
           "km": 3.3
         },
@@ -2968,6 +3014,10 @@
         {
           "id": "IT-61929",
           "km": 1.8
+        },
+        {
+          "id": "IT-46791",
+          "km": 3.6
         },
         {
           "id": "IT-47894",
@@ -2984,12 +3034,20 @@
       ],
       "16": [
         {
+          "id": "IT-43439",
+          "km": 0
+        },
+        {
           "id": "IT-6506",
           "km": 3.9
         },
         {
           "id": "IT-55904",
           "km": 3.3
+        },
+        {
+          "id": "FR-34400018",
+          "km": 3.5
         },
         {
           "id": "FR-30900018",
@@ -3008,28 +3066,20 @@
           "km": 2.3
         },
         {
-          "id": "FR-34400018",
-          "km": 3.5
+          "id": "FR-6110009",
+          "km": 0.1
         },
         {
-          "id": "FR-30470004",
-          "km": 3.8
+          "id": "FR-6250010",
+          "km": 0.1
         },
         {
-          "id": "FR-30900023",
-          "km": 0.3
+          "id": "FR-6150008",
+          "km": 0.8
         },
         {
-          "id": "FR-13090018",
-          "km": 3.6
-        },
-        {
-          "id": "FR-13100017",
-          "km": 0.4
-        },
-        {
-          "id": "FR-13100014",
-          "km": 0.9
+          "id": "FR-13300010",
+          "km": 0.8
         }
       ]
     }

@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-02T15:02Z",
+  "genere_le": "2026-12-03T09:25Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-12-02T15:32"
+      "maj": "2026-12-03T09:19"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -16,7 +16,7 @@
     "veneto": {
       "libelle": "Veneto Strade — avis de circulation, province de Belluno",
       "url": "https://www.venetostrade.it/myportal/VSSPA/home",
-      "maj": "2026-12-02"
+      "maj": "2026-12-03"
     }
   },
   "messages": [
@@ -228,20 +228,6 @@
       "gps": [
         46.49653,
         11.35813
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "3123801",
-      "route": "A22 — Autostrada del Brennero",
-      "niveau": "fermeture",
-      "etat": "traffico bloccato",
-      "texte": "In direzione nord l'entrata di Bolzano Nord è CHIUSA al traffico dalle ore 21:00 alle ore 06:00 a causa di lavori.",
-      "debut": "2026-12-02",
-      "fin": "2026-12-03",
-      "gps": [
-        46.49449,
-        11.40832
       ]
     },
     {
@@ -652,6 +638,20 @@
     },
     {
       "source": "bz",
+      "id": "3030501",
+      "route": "LS/SP67 — Valle S. Silvestro",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "A Dobbiaco (km 0,000 – km 0,800) CHIUSURA al traffico dalle ore 12:00 fino a fine sfilata dei Krampus.",
+      "debut": "2026-12-06",
+      "fin": "2026-12-06",
+      "gps": [
+        46.73387,
+        12.22342
+      ]
+    },
+    {
+      "source": "bz",
       "id": "3165412",
       "route": "LS/SP73 — Renon",
       "niveau": "gene",
@@ -788,6 +788,20 @@
       "gps": [
         46.64479,
         11.58281
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3148312",
+      "route": "SS42 — Passo Mendola",
+      "niveau": "gene",
+      "etat": "rallentamenti",
+      "texte": "Nei pressi di Ganda (km 234,150 - km 234,350) senso unico alternato dalle ore 07:00 alle ore 18:00 a causa di lavori (giorni feriali).",
+      "debut": "2026-12-07",
+      "fin": "2026-12-10",
+      "gps": [
+        46.44117,
+        11.25344
       ]
     },
     {
