@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-03T09:25Z",
+  "genere_le": "2026-12-03T17:13Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-12-03T09:19"
+      "maj": "2026-12-03T17:47"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -228,6 +228,34 @@
       "gps": [
         46.49653,
         11.35813
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3164401",
+      "route": "A22 — Autostrada del Brennero",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "In direzione nord il tratto Bolzano Sud – Bolzano Nord è CHIUSO dalle ore 02:00 alle ore 06:00 a causa di lavori.",
+      "debut": "2026-12-03",
+      "fin": "2026-12-04",
+      "gps": [
+        46.47588,
+        11.3173
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "674601",
+      "route": "A22 — Autostrada del Brennero",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "In direzione sud il tratto Bolzano Nord – Bolzano Sud è CHIUSO al traffico dalle ore 21:00 alle ore 02:00 a causa di lavori.",
+      "debut": "2026-12-03",
+      "fin": "2026-12-04",
+      "gps": [
+        46.49371,
+        11.41292
       ]
     },
     {
@@ -792,7 +820,7 @@
     },
     {
       "source": "bz",
-      "id": "3148312",
+      "id": "3148301",
       "route": "SS42 — Passo Mendola",
       "niveau": "gene",
       "etat": "rallentamenti",
