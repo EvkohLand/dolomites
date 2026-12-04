@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-04T09:37Z",
+  "genere_le": "2026-12-04T16:24Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-12-04T10:29"
+      "maj": "2026-12-04T16:55"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -236,7 +236,7 @@
       "route": "A22 — Autostrada del Brennero",
       "niveau": "gene",
       "etat": "rallentamenti",
-      "texte": "In direzione nord tra Affi e Rovereto Sud rallentamenti per traffico intenso.",
+      "texte": "In direzione nord tra Reggiolo/Rolo e Trento Nord a tratti rallentamenti e code per traffico intenso.",
       "debut": "2026-12-04",
       "fin": "",
       "gps": [
@@ -498,20 +498,6 @@
     },
     {
       "source": "bz",
-      "id": "647512",
-      "route": "LS/SP184 — Vandoies di sotto",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "A Vandoies di Sotto (km 13,775 - km 14,200) senso unico alternato per la realizzazione di una pista ciclabile. Divieto di transito per autobus e veicoli con massa complessiva superiore a 7,5 t.",
-      "debut": "2026-08-17",
-      "fin": "2026-12-20",
-      "gps": [
-        46.81556,
-        11.72493
-      ]
-    },
-    {
-      "source": "bz",
       "id": "3042612",
       "route": "LS/SP19 — Cortaccia - Salorno",
       "niveau": "gene",
@@ -631,6 +617,20 @@
       "texte": "Ad Valdaora (km 1,320 - km 1,600) CHIUSURA al traffico dalle ore 17:00 alle ore 17:30 in occasione di un corteo Krampus.",
       "debut": "2026-12-06",
       "fin": "2026-12-06",
+      "gps": [
+        46.76004,
+        12.02565
+      ]
+    },
+    {
+      "source": "bz",
+      "id": "3170201",
+      "route": "LS/SP43 — Passo Furcia",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "Mercoledì 09.12.2026: A Valdaora di Mezzo (km 1,630 - km 2,130) CHIUSURA al traffico dalle ore 08:00 alle ore 16:00 per lavori alla condotta idrica.",
+      "debut": "2026-12-08",
+      "fin": "2026-12-09",
       "gps": [
         46.76004,
         12.02565
@@ -817,23 +817,15 @@
         46.47934,
         11.28411
       ]
-    },
-    {
-      "source": "bz",
-      "id": "3169601",
-      "route": "SS49 — della Pusteria",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "Tra Vandoies di Sopra e S.Sigismondo (km 18,500 - km 19,500) senso unico alternato e brevi interruzioni di massimo 10 minuti dalle ore 08:00 alle ore 12:00 per lavori di abbattimento alberi.",
-      "debut": "2026-12-02",
-      "fin": "2026-12-04",
-      "gps": [
-        46.81154,
-        11.7845
-      ]
     }
   ],
   "veneto": [
+    {
+      "titre": "Precisazione in merito all’ordinanza n.1389/2026. S.R. 563 “di Salesei” di interdizione totale al transito veicolare e pedonale tra le progressive km 3+100 km 4+600 (loc. Digonera).",
+      "texte": "OGGETTO: Situazione strade provinciali e regionali in Provincia di Belluno in gestione a Veneto Strade S.p.A. Aggiornamento al 04/12/2026 ore 14:45. Precisazione in merito all'ordinanza n. 1389/2026. S.R. 563 \"di Salesei\". Interdizione totale al transito veicolare e pedonale tra le progressive km 3+100 (Loc. Sopracordevole) e km 4+600 (loc. Digonera) in Comune di Rocca Pietore (BL). Si precisa che l'i nterdizione totale al transito veicolare e pedonale di cui all'ordinanza in oggetto è valida…",
+      "date": "2026-12-04T14:33",
+      "url": "https://www.venetostrade.it/myportal/VSSPA/avvisi/precisazione-in-merito-allordinanza-n-13892026-sr-563-di-salesei-interdizione-totale-al-transito-veicolare-e-pedonale-tra-le-progressive-km-3100-loc-sopracordevole-e-km-4600-loc-digonera-in-comune-di-rocca-pietore-bl"
+    },
     {
       "titre": "Chiusura SP 563 \"di Salesei\" dal km 3+100 Loc Sopracordevole, al km 4+700 loc Digonera causa frana.",
       "texte": "Situazione strade provinciali e regionali in Provincia di Belluno in gestione a Veneto Strade S.p.A. Aggiornamento al 01/12/2026 ore 08:00 Si comunica la chiusura del seguente tratto stradale: - S.P. 563 \"di Salesei\" dalla progressiva km 3+100 (loc. Sopracordevole) alla progressiva km 4+700 (loc. Digonera) a causa di frana.",
