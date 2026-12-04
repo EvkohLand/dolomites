@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-03T17:13Z",
+  "genere_le": "2026-12-04T09:37Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-12-03T17:47"
+      "maj": "2026-12-04T10:29"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -16,7 +16,7 @@
     "veneto": {
       "libelle": "Veneto Strade — avis de circulation, province de Belluno",
       "url": "https://www.venetostrade.it/myportal/VSSPA/home",
-      "maj": "2026-12-03"
+      "maj": "2026-12-04"
     }
   },
   "messages": [
@@ -222,7 +222,7 @@
       "route": "",
       "niveau": "gene",
       "etat": "rallentamenti",
-      "texte": "Per uno sciopero nazionale di 24 ore i treni di Trenitalia e SAD dalle ore 21:00 di giovedì 03.12.2026 alle ore 21:00 di venerdì 04.12.2026 potranno subire soppressioni e ritardi. Lo sciopero può interessare anche i treni a lunga percorrenza. Venerdì 04.12.2026 dalle ore 00:00 alle ore 24:00 ci potranno essere cambiamenti di orario e cancellazioni sugli autobus di SASA e Simobil. I servizi…",
+      "texte": "Per uno sciopero nazionale di 24 ore i treni di Trenitalia e SAD fino alle ore 21:00 potranno subire soppressioni e ritardi. Lo sciopero può interessare anche i treni a lunga percorrenza. Fino alle ore 24:00 ci potranno essere cambiamenti di orario e cancellazioni sugli autobus di SASA e Simobil. I servizi minimi degli autobus sono garantiti dalle ore 06:00 alle ore 09:00 e dalle ore 12:00 alle…",
       "debut": "2026-11-30",
       "fin": "2026-12-04",
       "gps": [
@@ -232,30 +232,16 @@
     },
     {
       "source": "bz",
-      "id": "3164401",
+      "id": "3170001",
       "route": "A22 — Autostrada del Brennero",
-      "niveau": "fermeture",
-      "etat": "traffico bloccato",
-      "texte": "In direzione nord il tratto Bolzano Sud – Bolzano Nord è CHIUSO dalle ore 02:00 alle ore 06:00 a causa di lavori.",
-      "debut": "2026-12-03",
-      "fin": "2026-12-04",
+      "niveau": "gene",
+      "etat": "rallentamenti",
+      "texte": "In direzione nord tra Affi e Rovereto Sud rallentamenti per traffico intenso.",
+      "debut": "2026-12-04",
+      "fin": "",
       "gps": [
-        46.47588,
-        11.3173
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "674601",
-      "route": "A22 — Autostrada del Brennero",
-      "niveau": "fermeture",
-      "etat": "traffico bloccato",
-      "texte": "In direzione sud il tratto Bolzano Nord – Bolzano Sud è CHIUSO al traffico dalle ore 21:00 alle ore 02:00 a causa di lavori.",
-      "debut": "2026-12-03",
-      "fin": "2026-12-04",
-      "gps": [
-        46.49371,
-        11.41292
+        45.80389,
+        11.0171
       ]
     },
     {
@@ -442,20 +428,6 @@
     },
     {
       "source": "bz",
-      "id": "3168612",
-      "route": "LS/SP134 — Soprabolzano",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "Tra \"Weber im Moos\" e Costalovara (km 0,790 - km 0,840) senso unico alternato per lavori di scavo.",
-      "debut": "2026-11-30",
-      "fin": "2026-12-03",
-      "gps": [
-        46.52065,
-        11.44338
-      ]
-    },
-    {
-      "source": "bz",
       "id": "2892012",
       "route": "LS/SP153 — Fundres",
       "niveau": "gene",
@@ -610,6 +582,20 @@
     },
     {
       "source": "bz",
+      "id": "573812",
+      "route": "LS/SP25 — Alpe di Siusi",
+      "niveau": "fermeture",
+      "etat": "traffico bloccato",
+      "texte": "A S. Valentino (km 2,500) CHIUSURA al traffico dalle ore 09:00 alle ore 17:00. Nel caso in cui i 250 parcheggi sull`Alpe di Siusi fossero già occupati prima delle ore 09:00, la strada viene chiusa prima (vale anche per gli autobus). Ulteriori informazioni: www.alpedisiusi.info.",
+      "debut": "2026-12-04",
+      "fin": "2027-04-04",
+      "gps": [
+        46.54948,
+        11.58307
+      ]
+    },
+    {
+      "source": "bz",
       "id": "2813401",
       "route": "LS/SP31 — Elvas - Sciaves",
       "niveau": "fermeture",
@@ -694,7 +680,7 @@
     },
     {
       "source": "bz",
-      "id": "589701",
+      "id": "589712",
       "route": "LS/SP94 — Fortezza - Aica",
       "niveau": "fermeture",
       "etat": "traffico bloccato",
@@ -778,20 +764,6 @@
     },
     {
       "source": "bz",
-      "id": "3169101",
-      "route": "SS12 — dell'Abetone e del Brennero",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "Tra il casello autostradale di Bolzano Nord e Prato Isarco all’altezza della ditta “Gastrofresh” (km 445,000 - km 445,050; km 445,300 - km 445,500) a tratti senso unico alternato dalle ore 09:00 alle ore 12:00 e dalle ore 13:00 alle ore 16:00 a causa di lavori.",
-      "debut": "2026-11-30",
-      "fin": "2026-12-03",
-      "gps": [
-        46.49276,
-        11.43163
-      ]
-    },
-    {
-      "source": "bz",
       "id": "609508",
       "route": "SS241 — di Val d'Ega e Passo Costalunga",
       "niveau": "info",
@@ -848,39 +820,11 @@
     },
     {
       "source": "bz",
-      "id": "2996601",
-      "route": "SS49 — della Pusteria",
-      "niveau": "fermeture",
-      "etat": "traffico bloccato",
-      "texte": "Sulla circonvallazione di Monguelfo (km 47,900 - km 51,000) CHIUSURA NOTTURNA dalle ore 19:00 alle ore 05:00 per lavori di manutenzione nella galleria. Il traffico viene deviato tramite SP 46racc e strade comunali.",
-      "debut": "2026-12-03",
-      "fin": "2026-12-04",
-      "gps": [
-        46.76059,
-        12.09334
-      ]
-    },
-    {
-      "source": "bz",
-      "id": "3169001",
-      "route": "SS49 — della Pusteria",
-      "niveau": "gene",
-      "etat": "rallentamenti",
-      "texte": "Tra Rasun di Sotto e il lago artificiale di Valdaora (km 43,600 - km 43,920) senso unico alternato dalle ore 07:00 alle ore 16:00 per lavori di taglio alberi.",
-      "debut": "2026-12-01",
-      "fin": "2026-12-04",
-      "gps": [
-        46.76522,
-        12.04666
-      ]
-    },
-    {
-      "source": "bz",
       "id": "3169601",
       "route": "SS49 — della Pusteria",
       "niveau": "gene",
       "etat": "rallentamenti",
-      "texte": "Tra Vandoies di Sopra e S.Sigismondo (km 18,500 - km 19,500) senso unico alternato e brevi interruzioni di massimo 10 minuti dalle ore 12:30 alle ore 16:00 e venerdí 04.12.2026 dalle ore 08:00 alle ore 12:00 per lavori di abbattimento alberi.",
+      "texte": "Tra Vandoies di Sopra e S.Sigismondo (km 18,500 - km 19,500) senso unico alternato e brevi interruzioni di massimo 10 minuti dalle ore 08:00 alle ore 12:00 per lavori di abbattimento alberi.",
       "debut": "2026-12-02",
       "fin": "2026-12-04",
       "gps": [
