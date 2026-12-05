@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-05T11:47Z",
+  "genere_le": "2026-12-05T16:35Z",
   "rayon_km": 5,
   "note": "Copie de secours, lue hors ligne ou si la source directe ne répond pas. Messages en cours à moins de 5 km d'un tracé.",
   "sources": {
     "bz": {
       "libelle": "Centrale trafic de la Province de Bolzano",
       "url": "https://verkehr.provinz.bz.it/it/",
-      "maj": "2026-12-05T11:25"
+      "maj": "2026-12-05T17:33"
     },
     "anas": {
       "libelle": "ANAS, VAI — viabilité des routes nationales",
@@ -222,7 +222,7 @@
       "route": "A22 — Autostrada del Brennero",
       "niveau": "gene",
       "etat": "rallentamenti",
-      "texte": "In direzione nord tra Reggiolo/Rolo ed Egna a tratti rallentamenti e code per traffico intenso.",
+      "texte": "In direzione nord tra Verona Nord ed Egna a tratti rallentamenti e code per traffico intenso.",
       "debut": "2026-12-05",
       "fin": "",
       "gps": [
